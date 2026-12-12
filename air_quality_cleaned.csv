@@ -1,0 +1,825 @@
+Country,State,City,Place,LastUpdate,Avg,Max,Min,Pollutants
+India,Andhra_Pradesh,Amaravati,"Secretariat, Amaravati - APPCB",2018-12-21 03:00:00,70.0,108.0,42.0,PM2.5
+India,Andhra_Pradesh,Amaravati,"Secretariat, Amaravati - APPCB",2018-12-21 03:00:00,76.0,102.0,43.0,PM10
+India,Andhra_Pradesh,Amaravati,"Secretariat, Amaravati - APPCB",2018-12-21 03:00:00,73.0,118.0,46.0,NO2
+India,Andhra_Pradesh,Amaravati,"Secretariat, Amaravati - APPCB",2018-12-21 03:00:00,5.0,6.0,4.0,NH3
+India,Andhra_Pradesh,Amaravati,"Secretariat, Amaravati - APPCB",2018-12-21 03:00:00,41.0,109.0,2.0,SO2
+India,Andhra_Pradesh,Amaravati,"Secretariat, Amaravati - APPCB",2018-12-21 03:00:00,44.0,102.0,18.0,CO
+India,Andhra_Pradesh,Amaravati,"Secretariat, Amaravati - APPCB",2018-12-21 03:00:00,29.0,35.0,12.0,OZONE
+India,Andhra_Pradesh,Rajamahendravaram,"Anand Kala Kshetram, Rajamahendravaram - APPCB",2018-12-21 03:00:00,,,,PM2.5
+India,Andhra_Pradesh,Rajamahendravaram,"Anand Kala Kshetram, Rajamahendravaram - APPCB",2018-12-21 03:00:00,,,,PM10
+India,Andhra_Pradesh,Rajamahendravaram,"Anand Kala Kshetram, Rajamahendravaram - APPCB",2018-12-21 03:00:00,,,,NO2
+India,Andhra_Pradesh,Rajamahendravaram,"Anand Kala Kshetram, Rajamahendravaram - APPCB",2018-12-21 03:00:00,,,,NH3
+India,Andhra_Pradesh,Rajamahendravaram,"Anand Kala Kshetram, Rajamahendravaram - APPCB",2018-12-21 03:00:00,,,,SO2
+India,Andhra_Pradesh,Rajamahendravaram,"Anand Kala Kshetram, Rajamahendravaram - APPCB",2018-12-21 03:00:00,30.0,103.0,2.0,CO
+India,Andhra_Pradesh,Rajamahendravaram,"Anand Kala Kshetram, Rajamahendravaram - APPCB",2018-12-21 03:00:00,108.0,130.0,51.0,OZONE
+India,Andhra_Pradesh,Tirupati,"Tirumala, Tirupati - APPCB",2018-12-21 03:00:00,46.0,72.0,28.0,PM2.5
+India,Andhra_Pradesh,Tirupati,"Tirumala, Tirupati - APPCB",2018-12-21 03:00:00,64.0,83.0,40.0,PM10
+India,Andhra_Pradesh,Tirupati,"Tirumala, Tirupati - APPCB",2018-12-21 03:00:00,61.0,89.0,36.0,NO2
+India,Andhra_Pradesh,Tirupati,"Tirumala, Tirupati - APPCB",2018-12-21 03:00:00,2.0,3.0,2.0,NH3
+India,Andhra_Pradesh,Tirupati,"Tirumala, Tirupati - APPCB",2018-12-21 03:00:00,10.0,12.0,6.0,SO2
+India,Andhra_Pradesh,Tirupati,"Tirumala, Tirupati - APPCB",2018-12-21 03:00:00,16.0,25.0,6.0,CO
+India,Andhra_Pradesh,Tirupati,"Tirumala, Tirupati - APPCB",2018-12-21 03:00:00,36.0,58.0,27.0,OZONE
+India,Andhra_Pradesh,Vijayawada,"PWD Grounds, Vijayawada - APPCB",2018-12-21 03:00:00,46.0,73.0,32.0,PM2.5
+India,Andhra_Pradesh,Vijayawada,"PWD Grounds, Vijayawada - APPCB",2018-12-21 03:00:00,65.0,74.0,50.0,PM10
+India,Andhra_Pradesh,Vijayawada,"PWD Grounds, Vijayawada - APPCB",2018-12-21 03:00:00,15.0,18.0,13.0,NO2
+India,Andhra_Pradesh,Vijayawada,"PWD Grounds, Vijayawada - APPCB",2018-12-21 03:00:00,2.0,3.0,2.0,NH3
+India,Andhra_Pradesh,Vijayawada,"PWD Grounds, Vijayawada - APPCB",2018-12-21 03:00:00,14.0,23.0,11.0,SO2
+India,Andhra_Pradesh,Vijayawada,"PWD Grounds, Vijayawada - APPCB",2018-12-21 03:00:00,41.0,78.0,34.0,CO
+India,Andhra_Pradesh,Visakhapatnam,"GVM Corporation, Visakhapatnam - APPCB",2018-12-21 03:00:00,71.0,96.0,53.0,PM2.5
+India,Andhra_Pradesh,Visakhapatnam,"GVM Corporation, Visakhapatnam - APPCB",2018-12-21 03:00:00,76.0,101.0,54.0,PM10
+India,Andhra_Pradesh,Visakhapatnam,"GVM Corporation, Visakhapatnam - APPCB",2018-12-21 03:00:00,39.0,81.0,13.0,NO2
+India,Andhra_Pradesh,Visakhapatnam,"GVM Corporation, Visakhapatnam - APPCB",2018-12-21 03:00:00,3.0,4.0,2.0,NH3
+India,Andhra_Pradesh,Visakhapatnam,"GVM Corporation, Visakhapatnam - APPCB",2018-12-21 03:00:00,6.0,13.0,2.0,SO2
+India,Andhra_Pradesh,Visakhapatnam,"GVM Corporation, Visakhapatnam - APPCB",2018-12-21 03:00:00,68.0,81.0,39.0,OZONE
+India,Bihar,Gaya,"Collectorate, Gaya - BSPCB",2018-12-21 03:00:00,342.0,456.0,226.0,PM2.5
+India,Bihar,Gaya,"Collectorate, Gaya - BSPCB",2018-12-21 03:00:00,12.0,15.0,10.0,NO2
+India,Bihar,Gaya,"Collectorate, Gaya - BSPCB",2018-12-21 03:00:00,11.0,26.0,4.0,SO2
+India,Bihar,Gaya,"Collectorate, Gaya - BSPCB",2018-12-21 03:00:00,54.0,115.0,7.0,CO
+India,Bihar,Gaya,"Collectorate, Gaya - BSPCB",2018-12-21 03:00:00,56.0,74.0,27.0,OZONE
+India,Bihar,Muzaffarpur,"Muzaffarpur Collectorate, Muzaffarpur - BSPCB",2018-12-21 03:00:00,436.0,500.0,270.0,PM2.5
+India,Bihar,Muzaffarpur,"Muzaffarpur Collectorate, Muzaffarpur - BSPCB",2018-12-21 03:00:00,29.0,68.0,20.0,NO2
+India,Bihar,Muzaffarpur,"Muzaffarpur Collectorate, Muzaffarpur - BSPCB",2018-12-21 03:00:00,29.0,98.0,12.0,SO2
+India,Bihar,Muzaffarpur,"Muzaffarpur Collectorate, Muzaffarpur - BSPCB",2018-12-21 03:00:00,68.0,111.0,2.0,CO
+India,Bihar,Muzaffarpur,"Muzaffarpur Collectorate, Muzaffarpur - BSPCB",2018-12-21 03:00:00,61.0,132.0,32.0,OZONE
+India,Bihar,Patna,"IGSC Planetarium Complex, Patna - BSPCB",2018-12-21 03:00:00,457.0,500.0,325.0,PM2.5
+India,Bihar,Patna,"IGSC Planetarium Complex, Patna - BSPCB",2018-12-21 03:00:00,15.0,22.0,11.0,NO2
+India,Bihar,Patna,"IGSC Planetarium Complex, Patna - BSPCB",2018-12-21 03:00:00,34.0,47.0,20.0,SO2
+India,Bihar,Patna,"IGSC Planetarium Complex, Patna - BSPCB",2018-12-21 03:00:00,95.0,148.0,71.0,CO
+India,Delhi,Delhi,"Alipur, Delhi - DPCC",2018-12-21 03:00:00,389.0,475.0,247.0,PM2.5
+India,Delhi,Delhi,"Alipur, Delhi - DPCC",2018-12-21 03:00:00,314.0,446.0,154.0,PM10
+India,Delhi,Delhi,"Alipur, Delhi - DPCC",2018-12-21 03:00:00,131.0,194.0,61.0,NO2
+India,Delhi,Delhi,"Alipur, Delhi - DPCC",2018-12-21 03:00:00,10.0,15.0,6.0,NH3
+India,Delhi,Delhi,"Alipur, Delhi - DPCC",2018-12-21 03:00:00,30.0,48.0,16.0,SO2
+India,Delhi,Delhi,"Alipur, Delhi - DPCC",2018-12-21 03:00:00,56.0,109.0,25.0,CO
+India,Delhi,Delhi,"Alipur, Delhi - DPCC",2018-12-21 03:00:00,41.0,86.0,1.0,OZONE
+India,Delhi,Delhi,"Anand Vihar, Delhi - DPCC",2018-12-21 03:00:00,,,,PM2.5
+India,Delhi,Delhi,"Anand Vihar, Delhi - DPCC",2018-12-21 03:00:00,,,,PM10
+India,Delhi,Delhi,"Anand Vihar, Delhi - DPCC",2018-12-21 03:00:00,,,,NO2
+India,Delhi,Delhi,"Anand Vihar, Delhi - DPCC",2018-12-21 03:00:00,,,,NH3
+India,Delhi,Delhi,"Anand Vihar, Delhi - DPCC",2018-12-21 03:00:00,,,,SO2
+India,Delhi,Delhi,"Anand Vihar, Delhi - DPCC",2018-12-21 03:00:00,89.0,175.0,68.0,CO
+India,Delhi,Delhi,"Anand Vihar, Delhi - DPCC",2018-12-21 03:00:00,20.0,29.0,11.0,OZONE
+India,Delhi,Delhi,"Ashok Vihar, Delhi - DPCC",2018-12-21 03:00:00,418.0,500.0,313.0,PM2.5
+India,Delhi,Delhi,"Ashok Vihar, Delhi - DPCC",2018-12-21 03:00:00,333.0,455.0,194.0,PM10
+India,Delhi,Delhi,"Ashok Vihar, Delhi - DPCC",2018-12-21 03:00:00,40.0,88.0,4.0,NO2
+India,Delhi,Delhi,"Ashok Vihar, Delhi - DPCC",2018-12-21 03:00:00,10.0,12.0,8.0,NH3
+India,Delhi,Delhi,"Ashok Vihar, Delhi - DPCC",2018-12-21 03:00:00,29.0,51.0,14.0,SO2
+India,Delhi,Delhi,"Ashok Vihar, Delhi - DPCC",2018-12-21 03:00:00,86.0,120.0,55.0,CO
+India,Delhi,Delhi,"Ashok Vihar, Delhi - DPCC",2018-12-21 03:00:00,63.0,140.0,6.0,OZONE
+India,Delhi,Delhi,"Aya Nagar, Delhi - IMD",2018-12-21 03:00:00,329.0,430.0,153.0,PM2.5
+India,Delhi,Delhi,"Aya Nagar, Delhi - IMD",2018-12-21 03:00:00,257.0,424.0,125.0,PM10
+India,Delhi,Delhi,"Aya Nagar, Delhi - IMD",2018-12-21 03:00:00,25.0,29.0,13.0,NO2
+India,Delhi,Delhi,"Aya Nagar, Delhi - IMD",2018-12-21 03:00:00,114.0,116.0,100.0,CO
+India,Delhi,Delhi,"Aya Nagar, Delhi - IMD",2018-12-21 03:00:00,45.0,88.0,32.0,OZONE
+India,Delhi,Delhi,"Bawana, Delhi - DPCC",2018-12-21 03:00:00,311.0,365.0,203.0,PM2.5
+India,Delhi,Delhi,"Bawana, Delhi - DPCC",2018-12-21 03:00:00,345.0,454.0,199.0,PM10
+India,Delhi,Delhi,"Bawana, Delhi - DPCC",2018-12-21 03:00:00,64.0,115.0,18.0,NO2
+India,Delhi,Delhi,"Bawana, Delhi - DPCC",2018-12-21 03:00:00,17.0,21.0,13.0,NH3
+India,Delhi,Delhi,"Bawana, Delhi - DPCC",2018-12-21 03:00:00,21.0,32.0,9.0,SO2
+India,Delhi,Delhi,"Bawana, Delhi - DPCC",2018-12-21 03:00:00,65.0,107.0,35.0,CO
+India,Delhi,Delhi,"Bawana, Delhi - DPCC",2018-12-21 03:00:00,56.0,145.0,2.0,OZONE
+India,Delhi,Delhi,"Burari Crossing, Delhi - IMD",2018-12-21 03:00:00,388.0,500.0,226.0,PM2.5
+India,Delhi,Delhi,"Burari Crossing, Delhi - IMD",2018-12-21 03:00:00,317.0,500.0,150.0,PM10
+India,Delhi,Delhi,"Burari Crossing, Delhi - IMD",2018-12-21 03:00:00,28.0,38.0,21.0,NO2
+India,Delhi,Delhi,"Burari Crossing, Delhi - IMD",2018-12-21 03:00:00,106.0,110.0,71.0,CO
+India,Delhi,Delhi,"Burari Crossing, Delhi - IMD",2018-12-21 03:00:00,27.0,40.0,24.0,OZONE
+India,Delhi,Delhi,"CRRI Mathura Road, Delhi - IMD",2018-12-21 03:00:00,385.0,500.0,185.0,PM2.5
+India,Delhi,Delhi,"CRRI Mathura Road, Delhi - IMD",2018-12-21 03:00:00,360.0,497.0,159.0,PM10
+India,Delhi,Delhi,"CRRI Mathura Road, Delhi - IMD",2018-12-21 03:00:00,85.0,117.0,61.0,NO2
+India,Delhi,Delhi,"CRRI Mathura Road, Delhi - IMD",2018-12-21 03:00:00,84.0,169.0,51.0,CO
+India,Delhi,Delhi,"CRRI Mathura Road, Delhi - IMD",2018-12-21 03:00:00,41.0,42.0,41.0,OZONE
+India,Delhi,Delhi,"DTU, Delhi - CPCB",2018-12-21 03:00:00,401.0,500.0,234.0,PM2.5
+India,Delhi,Delhi,"DTU, Delhi - CPCB",2018-12-21 03:00:00,350.0,500.0,172.0,PM10
+India,Delhi,Delhi,"DTU, Delhi - CPCB",2018-12-21 03:00:00,64.0,83.0,49.0,NO2
+India,Delhi,Delhi,"DTU, Delhi - CPCB",2018-12-21 03:00:00,6.0,7.0,5.0,NH3
+India,Delhi,Delhi,"DTU, Delhi - CPCB",2018-12-21 03:00:00,15.0,31.0,8.0,SO2
+India,Delhi,Delhi,"DTU, Delhi - CPCB",2018-12-21 03:00:00,80.0,127.0,48.0,CO
+India,Delhi,Delhi,"DTU, Delhi - CPCB",2018-12-21 03:00:00,72.0,114.0,48.0,OZONE
+India,Delhi,Delhi,"Dr. Karni Singh Shooting Range, Delhi - DPCC",2018-12-21 03:00:00,361.0,436.0,187.0,PM2.5
+India,Delhi,Delhi,"Dr. Karni Singh Shooting Range, Delhi - DPCC",2018-12-21 03:00:00,278.0,413.0,129.0,PM10
+India,Delhi,Delhi,"Dr. Karni Singh Shooting Range, Delhi - DPCC",2018-12-21 03:00:00,93.0,147.0,38.0,NO2
+India,Delhi,Delhi,"Dr. Karni Singh Shooting Range, Delhi - DPCC",2018-12-21 03:00:00,11.0,15.0,7.0,NH3
+India,Delhi,Delhi,"Dr. Karni Singh Shooting Range, Delhi - DPCC",2018-12-21 03:00:00,25.0,55.0,13.0,SO2
+India,Delhi,Delhi,"Dr. Karni Singh Shooting Range, Delhi - DPCC",2018-12-21 03:00:00,51.0,128.0,20.0,CO
+India,Delhi,Delhi,"Dr. Karni Singh Shooting Range, Delhi - DPCC",2018-12-21 03:00:00,150.0,150.0,1.0,OZONE
+India,Delhi,Delhi,"Dwarka-Sector 8, Delhi - DPCC",2018-12-21 03:00:00,228.0,346.0,78.0,PM2.5
+India,Delhi,Delhi,"Dwarka-Sector 8, Delhi - DPCC",2018-12-21 03:00:00,383.0,500.0,187.0,PM10
+India,Delhi,Delhi,"Dwarka-Sector 8, Delhi - DPCC",2018-12-21 03:00:00,59.0,94.0,33.0,NO2
+India,Delhi,Delhi,"Dwarka-Sector 8, Delhi - DPCC",2018-12-21 03:00:00,12.0,16.0,9.0,NH3
+India,Delhi,Delhi,"Dwarka-Sector 8, Delhi - DPCC",2018-12-21 03:00:00,25.0,31.0,16.0,SO2
+India,Delhi,Delhi,"Dwarka-Sector 8, Delhi - DPCC",2018-12-21 03:00:00,75.0,183.0,40.0,CO
+India,Delhi,Delhi,"Dwarka-Sector 8, Delhi - DPCC",2018-12-21 03:00:00,36.0,84.0,2.0,OZONE
+India,Delhi,Delhi,"IGI Airport (T3), Delhi - IMD",2018-12-21 03:00:00,356.0,480.0,182.0,PM2.5
+India,Delhi,Delhi,"IGI Airport (T3), Delhi - IMD",2018-12-21 03:00:00,304.0,481.0,140.0,PM10
+India,Delhi,Delhi,"IGI Airport (T3), Delhi - IMD",2018-12-21 03:00:00,50.0,94.0,25.0,NO2
+India,Delhi,Delhi,"IGI Airport (T3), Delhi - IMD",2018-12-21 03:00:00,7.0,21.0,1.0,CO
+India,Delhi,Delhi,"IGI Airport (T3), Delhi - IMD",2018-12-21 03:00:00,8.0,22.0,1.0,OZONE
+India,Delhi,Delhi,"IHBAS, Dilshad Garden, Delhi - CPCB",2018-12-21 03:00:00,323.0,430.0,32.0,PM2.5
+India,Delhi,Delhi,"IHBAS, Dilshad Garden, Delhi - CPCB",2018-12-21 03:00:00,93.0,146.0,41.0,NO2
+India,Delhi,Delhi,"IHBAS, Dilshad Garden, Delhi - CPCB",2018-12-21 03:00:00,14.0,23.0,11.0,NH3
+India,Delhi,Delhi,"IHBAS, Dilshad Garden, Delhi - CPCB",2018-12-21 03:00:00,22.0,38.0,6.0,SO2
+India,Delhi,Delhi,"IHBAS, Dilshad Garden, Delhi - CPCB",2018-12-21 03:00:00,52.0,114.0,12.0,CO
+India,Delhi,Delhi,"ITO, Delhi - CPCB",2018-12-21 03:00:00,396.0,480.0,306.0,PM2.5
+India,Delhi,Delhi,"ITO, Delhi - CPCB",2018-12-21 03:00:00,272.0,420.0,164.0,PM10
+India,Delhi,Delhi,"ITO, Delhi - CPCB",2018-12-21 03:00:00,47.0,76.0,31.0,NO2
+India,Delhi,Delhi,"ITO, Delhi - CPCB",2018-12-21 03:00:00,12.0,30.0,2.0,NH3
+India,Delhi,Delhi,"ITO, Delhi - CPCB",2018-12-21 03:00:00,10.0,14.0,8.0,SO2
+India,Delhi,Delhi,"ITO, Delhi - CPCB",2018-12-21 03:00:00,88.0,157.0,58.0,CO
+India,Delhi,Delhi,"ITO, Delhi - CPCB",2018-12-21 03:00:00,15.0,31.0,4.0,OZONE
+India,Delhi,Delhi,"Jahangirpuri, Delhi - DPCC",2018-12-21 03:00:00,426.0,500.0,325.0,PM2.5
+India,Delhi,Delhi,"Jahangirpuri, Delhi - DPCC",2018-12-21 03:00:00,397.0,500.0,265.0,PM10
+India,Delhi,Delhi,"Jahangirpuri, Delhi - DPCC",2018-12-21 03:00:00,76.0,102.0,50.0,NO2
+India,Delhi,Delhi,"Jahangirpuri, Delhi - DPCC",2018-12-21 03:00:00,19.0,26.0,12.0,NH3
+India,Delhi,Delhi,"Jahangirpuri, Delhi - DPCC",2018-12-21 03:00:00,33.0,52.0,22.0,SO2
+India,Delhi,Delhi,"Jahangirpuri, Delhi - DPCC",2018-12-21 03:00:00,97.0,170.0,65.0,CO
+India,Delhi,Delhi,"Jahangirpuri, Delhi - DPCC",2018-12-21 03:00:00,36.0,82.0,4.0,OZONE
+India,Delhi,Delhi,"Jawaharlal Nehru Stadium, Delhi - DPCC",2018-12-21 03:00:00,411.0,500.0,267.0,PM2.5
+India,Delhi,Delhi,"Jawaharlal Nehru Stadium, Delhi - DPCC",2018-12-21 03:00:00,374.0,464.0,181.0,PM10
+India,Delhi,Delhi,"Jawaharlal Nehru Stadium, Delhi - DPCC",2018-12-21 03:00:00,101.0,157.0,37.0,NO2
+India,Delhi,Delhi,"Jawaharlal Nehru Stadium, Delhi - DPCC",2018-12-21 03:00:00,17.0,20.0,12.0,NH3
+India,Delhi,Delhi,"Jawaharlal Nehru Stadium, Delhi - DPCC",2018-12-21 03:00:00,30.0,60.0,17.0,SO2
+India,Delhi,Delhi,"Jawaharlal Nehru Stadium, Delhi - DPCC",2018-12-21 03:00:00,35.0,148.0,7.0,CO
+India,Delhi,Delhi,"Jawaharlal Nehru Stadium, Delhi - DPCC",2018-12-21 03:00:00,40.0,111.0,1.0,OZONE
+India,Delhi,Delhi,"Lodhi Road, Delhi - IMD",2018-12-21 03:00:00,329.0,437.0,194.0,PM2.5
+India,Delhi,Delhi,"Lodhi Road, Delhi - IMD",2018-12-21 03:00:00,274.0,428.0,150.0,PM10
+India,Delhi,Delhi,"Lodhi Road, Delhi - IMD",2018-12-21 03:00:00,50.0,74.0,31.0,NO2
+India,Delhi,Delhi,"Lodhi Road, Delhi - IMD",2018-12-21 03:00:00,24.0,112.0,12.0,CO
+India,Delhi,Delhi,"Lodhi Road, Delhi - IMD",2018-12-21 03:00:00,31.0,63.0,14.0,OZONE
+India,Delhi,Delhi,"Major Dhyan Chand National Stadium, Delhi - DPCC",2018-12-21 03:00:00,383.0,450.0,227.0,PM2.5
+India,Delhi,Delhi,"Major Dhyan Chand National Stadium, Delhi - DPCC",2018-12-21 03:00:00,361.0,476.0,181.0,PM10
+India,Delhi,Delhi,"Major Dhyan Chand National Stadium, Delhi - DPCC",2018-12-21 03:00:00,110.0,171.0,56.0,NO2
+India,Delhi,Delhi,"Major Dhyan Chand National Stadium, Delhi - DPCC",2018-12-21 03:00:00,10.0,12.0,8.0,NH3
+India,Delhi,Delhi,"Major Dhyan Chand National Stadium, Delhi - DPCC",2018-12-21 03:00:00,18.0,57.0,6.0,SO2
+India,Delhi,Delhi,"Major Dhyan Chand National Stadium, Delhi - DPCC",2018-12-21 03:00:00,77.0,161.0,48.0,CO
+India,Delhi,Delhi,"Major Dhyan Chand National Stadium, Delhi - DPCC",2018-12-21 03:00:00,30.0,79.0,1.0,OZONE
+India,Delhi,Delhi,"Mandir Marg, Delhi - DPCC",2018-12-21 03:00:00,379.0,438.0,251.0,PM2.5
+India,Delhi,Delhi,"Mandir Marg, Delhi - DPCC",2018-12-21 03:00:00,235.0,311.0,150.0,PM10
+India,Delhi,Delhi,"Mandir Marg, Delhi - DPCC",2018-12-21 03:00:00,187.0,305.0,20.0,NO2
+India,Delhi,Delhi,"Mandir Marg, Delhi - DPCC",2018-12-21 03:00:00,10.0,16.0,6.0,NH3
+India,Delhi,Delhi,"Mandir Marg, Delhi - DPCC",2018-12-21 03:00:00,4.0,7.0,1.0,SO2
+India,Delhi,Delhi,"Mandir Marg, Delhi - DPCC",2018-12-21 03:00:00,70.0,129.0,28.0,CO
+India,Delhi,Delhi,"Mandir Marg, Delhi - DPCC",2018-12-21 03:00:00,28.0,44.0,10.0,OZONE
+India,Delhi,Delhi,"Mundka, Delhi - DPCC",2018-12-21 03:00:00,433.0,500.0,327.0,PM2.5
+India,Delhi,Delhi,"Mundka, Delhi - DPCC",2018-12-21 03:00:00,414.0,500.0,274.0,PM10
+India,Delhi,Delhi,"Mundka, Delhi - DPCC",2018-12-21 03:00:00,74.0,117.0,33.0,NO2
+India,Delhi,Delhi,"Mundka, Delhi - DPCC",2018-12-21 03:00:00,16.0,19.0,12.0,NH3
+India,Delhi,Delhi,"Mundka, Delhi - DPCC",2018-12-21 03:00:00,34.0,43.0,24.0,SO2
+India,Delhi,Delhi,"Mundka, Delhi - DPCC",2018-12-21 03:00:00,79.0,128.0,55.0,CO
+India,Delhi,Delhi,"Mundka, Delhi - DPCC",2018-12-21 03:00:00,41.0,102.0,6.0,OZONE
+India,Delhi,Delhi,"NSIT Dwarka, Delhi - CPCB",2018-12-21 03:00:00,358.0,500.0,106.0,PM2.5
+India,Delhi,Delhi,"NSIT Dwarka, Delhi - CPCB",2018-12-21 03:00:00,46.0,89.0,21.0,NO2
+India,Delhi,Delhi,"NSIT Dwarka, Delhi - CPCB",2018-12-21 03:00:00,17.0,46.0,2.0,SO2
+India,Delhi,Delhi,"NSIT Dwarka, Delhi - CPCB",2018-12-21 03:00:00,28.0,143.0,11.0,CO
+India,Delhi,Delhi,"NSIT Dwarka, Delhi - CPCB",2018-12-21 03:00:00,26.0,84.0,3.0,OZONE
+India,Delhi,Delhi,"Najafgarh, Delhi - DPCC",2018-12-21 03:00:00,336.0,407.0,260.0,PM2.5
+India,Delhi,Delhi,"Najafgarh, Delhi - DPCC",2018-12-21 03:00:00,201.0,342.0,158.0,PM10
+India,Delhi,Delhi,"Najafgarh, Delhi - DPCC",2018-12-21 03:00:00,76.0,105.0,45.0,NO2
+India,Delhi,Delhi,"Najafgarh, Delhi - DPCC",2018-12-21 03:00:00,11.0,14.0,8.0,NH3
+India,Delhi,Delhi,"Najafgarh, Delhi - DPCC",2018-12-21 03:00:00,6.0,14.0,1.0,SO2
+India,Delhi,Delhi,"Najafgarh, Delhi - DPCC",2018-12-21 03:00:00,55.0,75.0,34.0,CO
+India,Delhi,Delhi,"Najafgarh, Delhi - DPCC",2018-12-21 03:00:00,50.0,127.0,1.0,OZONE
+India,Delhi,Delhi,"Narela, Delhi - DPCC",2018-12-21 03:00:00,392.0,483.0,275.0,PM2.5
+India,Delhi,Delhi,"Narela, Delhi - DPCC",2018-12-21 03:00:00,307.0,445.0,189.0,PM10
+India,Delhi,Delhi,"Narela, Delhi - DPCC",2018-12-21 03:00:00,53.0,121.0,12.0,NO2
+India,Delhi,Delhi,"Narela, Delhi - DPCC",2018-12-21 03:00:00,18.0,19.0,15.0,NH3
+India,Delhi,Delhi,"Narela, Delhi - DPCC",2018-12-21 03:00:00,8.0,16.0,2.0,SO2
+India,Delhi,Delhi,"Narela, Delhi - DPCC",2018-12-21 03:00:00,64.0,121.0,35.0,CO
+India,Delhi,Delhi,"Narela, Delhi - DPCC",2018-12-21 03:00:00,50.0,94.0,2.0,OZONE
+India,Delhi,Delhi,"Nehru Nagar, Delhi - DPCC",2018-12-21 03:00:00,439.0,500.0,318.0,PM2.5
+India,Delhi,Delhi,"Nehru Nagar, Delhi - DPCC",2018-12-21 03:00:00,378.0,500.0,183.0,PM10
+India,Delhi,Delhi,"Nehru Nagar, Delhi - DPCC",2018-12-21 03:00:00,102.0,173.0,59.0,NO2
+India,Delhi,Delhi,"Nehru Nagar, Delhi - DPCC",2018-12-21 03:00:00,17.0,24.0,11.0,NH3
+India,Delhi,Delhi,"Nehru Nagar, Delhi - DPCC",2018-12-21 03:00:00,38.0,65.0,20.0,SO2
+India,Delhi,Delhi,"Nehru Nagar, Delhi - DPCC",2018-12-21 03:00:00,80.0,198.0,53.0,CO
+India,Delhi,Delhi,"Nehru Nagar, Delhi - DPCC",2018-12-21 03:00:00,41.0,118.0,1.0,OZONE
+India,Delhi,Delhi,"North Campus, DU, Delhi - IMD",2018-12-21 03:00:00,349.0,442.0,157.0,PM2.5
+India,Delhi,Delhi,"North Campus, DU, Delhi - IMD",2018-12-21 03:00:00,414.0,493.0,273.0,PM10
+India,Delhi,Delhi,"North Campus, DU, Delhi - IMD",2018-12-21 03:00:00,65.0,121.0,27.0,NO2
+India,Delhi,Delhi,"North Campus, DU, Delhi - IMD",2018-12-21 03:00:00,84.0,139.0,7.0,CO
+India,Delhi,Delhi,"North Campus, DU, Delhi - IMD",2018-12-21 03:00:00,32.0,42.0,22.0,OZONE
+India,Delhi,Delhi,"Okhla Phase-2, Delhi - DPCC",2018-12-21 03:00:00,380.0,457.0,207.0,PM2.5
+India,Delhi,Delhi,"Okhla Phase-2, Delhi - DPCC",2018-12-21 03:00:00,361.0,460.0,167.0,PM10
+India,Delhi,Delhi,"Okhla Phase-2, Delhi - DPCC",2018-12-21 03:00:00,85.0,109.0,62.0,NO2
+India,Delhi,Delhi,"Okhla Phase-2, Delhi - DPCC",2018-12-21 03:00:00,21.0,28.0,15.0,NH3
+India,Delhi,Delhi,"Okhla Phase-2, Delhi - DPCC",2018-12-21 03:00:00,16.0,29.0,8.0,SO2
+India,Delhi,Delhi,"Okhla Phase-2, Delhi - DPCC",2018-12-21 03:00:00,71.0,146.0,50.0,CO
+India,Delhi,Delhi,"Okhla Phase-2, Delhi - DPCC",2018-12-21 03:00:00,20.0,43.0,4.0,OZONE
+India,Delhi,Delhi,"Patparganj, Delhi - DPCC",2018-12-21 03:00:00,393.0,449.0,308.0,PM2.5
+India,Delhi,Delhi,"Patparganj, Delhi - DPCC",2018-12-21 03:00:00,308.0,422.0,206.0,PM10
+India,Delhi,Delhi,"Patparganj, Delhi - DPCC",2018-12-21 03:00:00,34.0,42.0,28.0,NO2
+India,Delhi,Delhi,"Patparganj, Delhi - DPCC",2018-12-21 03:00:00,22.0,29.0,16.0,NH3
+India,Delhi,Delhi,"Patparganj, Delhi - DPCC",2018-12-21 03:00:00,6.0,11.0,4.0,SO2
+India,Delhi,Delhi,"Patparganj, Delhi - DPCC",2018-12-21 03:00:00,58.0,126.0,40.0,CO
+India,Delhi,Delhi,"Patparganj, Delhi - DPCC",2018-12-21 03:00:00,20.0,54.0,1.0,OZONE
+India,Delhi,Delhi,"Punjabi Bagh, Delhi - DPCC",2018-12-21 03:00:00,395.0,459.0,278.0,PM2.5
+India,Delhi,Delhi,"Punjabi Bagh, Delhi - DPCC",2018-12-21 03:00:00,320.0,434.0,185.0,PM10
+India,Delhi,Delhi,"Punjabi Bagh, Delhi - DPCC",2018-12-21 03:00:00,119.0,203.0,75.0,NO2
+India,Delhi,Delhi,"Punjabi Bagh, Delhi - DPCC",2018-12-21 03:00:00,21.0,25.0,16.0,NH3
+India,Delhi,Delhi,"Punjabi Bagh, Delhi - DPCC",2018-12-21 03:00:00,,,,SO2
+India,Delhi,Delhi,"Punjabi Bagh, Delhi - DPCC",2018-12-21 03:00:00,65.0,143.0,32.0,CO
+India,Delhi,Delhi,"Punjabi Bagh, Delhi - DPCC",2018-12-21 03:00:00,38.0,95.0,6.0,OZONE
+India,Delhi,Delhi,"Pusa, Delhi - DPCC",2018-12-21 03:00:00,410.0,475.0,332.0,PM2.5
+India,Delhi,Delhi,"Pusa, Delhi - DPCC",2018-12-21 03:00:00,381.0,480.0,274.0,PM10
+India,Delhi,Delhi,"Pusa, Delhi - DPCC",2018-12-21 03:00:00,114.0,191.0,55.0,NO2
+India,Delhi,Delhi,"Pusa, Delhi - DPCC",2018-12-21 03:00:00,14.0,18.0,11.0,NH3
+India,Delhi,Delhi,"Pusa, Delhi - DPCC",2018-12-21 03:00:00,16.0,28.0,6.0,SO2
+India,Delhi,Delhi,"Pusa, Delhi - DPCC",2018-12-21 03:00:00,108.0,141.0,91.0,CO
+India,Delhi,Delhi,"Pusa, Delhi - DPCC",2018-12-21 03:00:00,18.0,42.0,1.0,OZONE
+India,Delhi,Delhi,"Pusa, Delhi - IMD",2018-12-21 03:00:00,354.0,430.0,250.0,PM2.5
+India,Delhi,Delhi,"Pusa, Delhi - IMD",2018-12-21 03:00:00,269.0,417.0,157.0,PM10
+India,Delhi,Delhi,"Pusa, Delhi - IMD",2018-12-21 03:00:00,60.0,108.0,34.0,NO2
+India,Delhi,Delhi,"Pusa, Delhi - IMD",2018-12-21 03:00:00,31.0,85.0,21.0,CO
+India,Delhi,Delhi,"Pusa, Delhi - IMD",2018-12-21 03:00:00,25.0,39.0,15.0,OZONE
+India,Delhi,Delhi,"R K Puram, Delhi - DPCC",2018-12-21 03:00:00,408.0,493.0,305.0,PM2.5
+India,Delhi,Delhi,"R K Puram, Delhi - DPCC",2018-12-21 03:00:00,364.0,493.0,173.0,PM10
+India,Delhi,Delhi,"R K Puram, Delhi - DPCC",2018-12-21 03:00:00,126.0,174.0,60.0,NO2
+India,Delhi,Delhi,"R K Puram, Delhi - DPCC",2018-12-21 03:00:00,10.0,13.0,7.0,NH3
+India,Delhi,Delhi,"R K Puram, Delhi - DPCC",2018-12-21 03:00:00,24.0,41.0,8.0,SO2
+India,Delhi,Delhi,"R K Puram, Delhi - DPCC",2018-12-21 03:00:00,47.0,182.0,10.0,CO
+India,Delhi,Delhi,"R K Puram, Delhi - DPCC",2018-12-21 03:00:00,185.0,185.0,51.0,OZONE
+India,Delhi,Delhi,"Rohini, Delhi - DPCC",2018-12-21 03:00:00,421.0,500.0,311.0,PM2.5
+India,Delhi,Delhi,"Rohini, Delhi - DPCC",2018-12-21 03:00:00,372.0,500.0,187.0,PM10
+India,Delhi,Delhi,"Rohini, Delhi - DPCC",2018-12-21 03:00:00,82.0,178.0,19.0,NO2
+India,Delhi,Delhi,"Rohini, Delhi - DPCC",2018-12-21 03:00:00,19.0,23.0,12.0,NH3
+India,Delhi,Delhi,"Rohini, Delhi - DPCC",2018-12-21 03:00:00,28.0,39.0,13.0,SO2
+India,Delhi,Delhi,"Rohini, Delhi - DPCC",2018-12-21 03:00:00,64.0,146.0,27.0,CO
+India,Delhi,Delhi,"Rohini, Delhi - DPCC",2018-12-21 03:00:00,50.0,119.0,2.0,OZONE
+India,Delhi,Delhi,"Shadipur, Delhi - CPCB",2018-12-21 03:00:00,393.0,456.0,302.0,PM2.5
+India,Delhi,Delhi,"Shadipur, Delhi - CPCB",2018-12-21 03:00:00,81.0,154.0,22.0,NO2
+India,Delhi,Delhi,"Shadipur, Delhi - CPCB",2018-12-21 03:00:00,12.0,21.0,7.0,SO2
+India,Delhi,Delhi,"Shadipur, Delhi - CPCB",2018-12-21 03:00:00,79.0,196.0,9.0,CO
+India,Delhi,Delhi,"Shadipur, Delhi - CPCB",2018-12-21 03:00:00,28.0,60.0,7.0,OZONE
+India,Delhi,Delhi,"Sirifort, Delhi - CPCB",2018-12-21 03:00:00,361.0,428.0,244.0,PM2.5
+India,Delhi,Delhi,"Sirifort, Delhi - CPCB",2018-12-21 03:00:00,392.0,500.0,264.0,PM10
+India,Delhi,Delhi,"Sirifort, Delhi - CPCB",2018-12-21 03:00:00,69.0,125.0,43.0,NO2
+India,Delhi,Delhi,"Sirifort, Delhi - CPCB",2018-12-21 03:00:00,6.0,12.0,3.0,NH3
+India,Delhi,Delhi,"Sirifort, Delhi - CPCB",2018-12-21 03:00:00,25.0,30.0,23.0,SO2
+India,Delhi,Delhi,"Sirifort, Delhi - CPCB",2018-12-21 03:00:00,42.0,164.0,19.0,CO
+India,Delhi,Delhi,"Sirifort, Delhi - CPCB",2018-12-21 03:00:00,37.0,47.0,28.0,OZONE
+India,Delhi,Delhi,"Sonia Vihar, Delhi - DPCC",2018-12-21 03:00:00,401.0,498.0,307.0,PM2.5
+India,Delhi,Delhi,"Sonia Vihar, Delhi - DPCC",2018-12-21 03:00:00,305.0,436.0,164.0,PM10
+India,Delhi,Delhi,"Sonia Vihar, Delhi - DPCC",2018-12-21 03:00:00,82.0,148.0,42.0,NO2
+India,Delhi,Delhi,"Sonia Vihar, Delhi - DPCC",2018-12-21 03:00:00,11.0,13.0,9.0,NH3
+India,Delhi,Delhi,"Sonia Vihar, Delhi - DPCC",2018-12-21 03:00:00,14.0,25.0,7.0,SO2
+India,Delhi,Delhi,"Sonia Vihar, Delhi - DPCC",2018-12-21 03:00:00,103.0,188.0,71.0,CO
+India,Delhi,Delhi,"Sonia Vihar, Delhi - DPCC",2018-12-21 03:00:00,48.0,113.0,7.0,OZONE
+India,Delhi,Delhi,"Sri Aurobindo Marg, Delhi - DPCC",2018-12-21 03:00:00,359.0,429.0,257.0,PM2.5
+India,Delhi,Delhi,"Sri Aurobindo Marg, Delhi - DPCC",2018-12-21 03:00:00,247.0,371.0,147.0,PM10
+India,Delhi,Delhi,"Sri Aurobindo Marg, Delhi - DPCC",2018-12-21 03:00:00,50.0,69.0,30.0,NO2
+India,Delhi,Delhi,"Sri Aurobindo Marg, Delhi - DPCC",2018-12-21 03:00:00,8.0,17.0,3.0,NH3
+India,Delhi,Delhi,"Sri Aurobindo Marg, Delhi - DPCC",2018-12-21 03:00:00,13.0,23.0,6.0,SO2
+India,Delhi,Delhi,"Sri Aurobindo Marg, Delhi - DPCC",2018-12-21 03:00:00,58.0,108.0,32.0,CO
+India,Delhi,Delhi,"Sri Aurobindo Marg, Delhi - DPCC",2018-12-21 03:00:00,49.0,80.0,8.0,OZONE
+India,Delhi,Delhi,"Vivek Vihar, Delhi - DPCC",2018-12-21 03:00:00,390.0,449.0,332.0,PM2.5
+India,Delhi,Delhi,"Vivek Vihar, Delhi - DPCC",2018-12-21 03:00:00,339.0,455.0,223.0,PM10
+India,Delhi,Delhi,"Vivek Vihar, Delhi - DPCC",2018-12-21 03:00:00,72.0,91.0,52.0,NO2
+India,Delhi,Delhi,"Vivek Vihar, Delhi - DPCC",2018-12-21 03:00:00,14.0,17.0,10.0,NH3
+India,Delhi,Delhi,"Vivek Vihar, Delhi - DPCC",2018-12-21 03:00:00,15.0,24.0,7.0,SO2
+India,Delhi,Delhi,"Vivek Vihar, Delhi - DPCC",2018-12-21 03:00:00,69.0,128.0,50.0,CO
+India,Delhi,Delhi,"Vivek Vihar, Delhi - DPCC",2018-12-21 03:00:00,52.0,144.0,3.0,OZONE
+India,Delhi,Delhi,"Wazirpur, Delhi - DPCC",2018-12-21 03:00:00,431.0,500.0,317.0,PM2.5
+India,Delhi,Delhi,"Wazirpur, Delhi - DPCC",2018-12-21 03:00:00,413.0,500.0,229.0,PM10
+India,Delhi,Delhi,"Wazirpur, Delhi - DPCC",2018-12-21 03:00:00,101.0,144.0,72.0,NO2
+India,Delhi,Delhi,"Wazirpur, Delhi - DPCC",2018-12-21 03:00:00,19.0,22.0,15.0,NH3
+India,Delhi,Delhi,"Wazirpur, Delhi - DPCC",2018-12-21 03:00:00,26.0,34.0,17.0,SO2
+India,Delhi,Delhi,"Wazirpur, Delhi - DPCC",2018-12-21 03:00:00,95.0,112.0,65.0,CO
+India,Delhi,Delhi,"Wazirpur, Delhi - DPCC",2018-12-21 03:00:00,35.0,78.0,3.0,OZONE
+India,Gujarat,Ahmedabad,"Maninagar, Ahmedabad - GPCB",2018-12-21 03:00:00,223.0,337.0,99.0,PM2.5
+India,Gujarat,Ahmedabad,"Maninagar, Ahmedabad - GPCB",2018-12-21 03:00:00,95.0,188.0,37.0,NO2
+India,Gujarat,Ahmedabad,"Maninagar, Ahmedabad - GPCB",2018-12-21 03:00:00,84.0,122.0,38.0,SO2
+India,Gujarat,Ahmedabad,"Maninagar, Ahmedabad - GPCB",2018-12-21 03:00:00,24.0,46.0,16.0,CO
+India,Gujarat,Ahmedabad,"Maninagar, Ahmedabad - GPCB",2018-12-21 03:00:00,,,,OZONE
+India,Haryana,Faridabad,"Sector- 16A, Faridabad, Haryana - HSPCB",2018-12-21 03:00:00,377.0,465.0,227.0,PM2.5
+India,Haryana,Faridabad,"Sector- 16A, Faridabad, Haryana - HSPCB",2018-12-21 03:00:00,114.0,181.0,38.0,NO2
+India,Haryana,Faridabad,"Sector- 16A, Faridabad, Haryana - HSPCB",2018-12-21 03:00:00,22.0,37.0,14.0,SO2
+India,Haryana,Faridabad,"Sector- 16A, Faridabad, Haryana - HSPCB",2018-12-21 03:00:00,69.0,123.0,28.0,CO
+India,Haryana,Faridabad,"Sector- 16A, Faridabad, Haryana - HSPCB",2018-12-21 03:00:00,53.0,88.0,1.0,OZONE
+India,Haryana,Gurugram,"NISE Gwal Pahari, Gurugram - IMD",2018-12-21 03:00:00,,,,PM2.5
+India,Haryana,Gurugram,"NISE Gwal Pahari, Gurugram - IMD",2018-12-21 03:00:00,,,,PM10
+India,Haryana,Gurugram,"NISE Gwal Pahari, Gurugram - IMD",2018-12-21 03:00:00,,,,NO2
+India,Haryana,Gurugram,"NISE Gwal Pahari, Gurugram - IMD",2018-12-21 03:00:00,,,,CO
+India,Haryana,Gurugram,"NISE Gwal Pahari, Gurugram - IMD",2018-12-21 03:00:00,,,,OZONE
+India,Haryana,Gurugram,"Vikas Sadan, Gurugram, Haryana - HSPCB",2018-12-21 03:00:00,229.0,312.0,134.0,PM2.5
+India,Haryana,Gurugram,"Vikas Sadan, Gurugram, Haryana - HSPCB",2018-12-21 03:00:00,131.0,249.0,33.0,NO2
+India,Haryana,Gurugram,"Vikas Sadan, Gurugram, Haryana - HSPCB",2018-12-21 03:00:00,16.0,34.0,2.0,SO2
+India,Haryana,Gurugram,"Vikas Sadan, Gurugram, Haryana - HSPCB",2018-12-21 03:00:00,20.0,88.0,3.0,CO
+India,Haryana,Gurugram,"Vikas Sadan, Gurugram, Haryana - HSPCB",2018-12-21 03:00:00,48.0,98.0,9.0,OZONE
+India,Haryana,Manesar,"Sector-2 IMT, Manesar - HSPCB",2018-12-21 03:00:00,265.0,451.0,78.0,PM2.5
+India,Haryana,Manesar,"Sector-2 IMT, Manesar - HSPCB",2018-12-21 03:00:00,207.0,500.0,81.0,PM10
+India,Haryana,Manesar,"Sector-2 IMT, Manesar - HSPCB",2018-12-21 03:00:00,25.0,42.0,11.0,NO2
+India,Haryana,Manesar,"Sector-2 IMT, Manesar - HSPCB",2018-12-21 03:00:00,6.0,11.0,2.0,NH3
+India,Haryana,Manesar,"Sector-2 IMT, Manesar - HSPCB",2018-12-21 03:00:00,2.0,3.0,1.0,SO2
+India,Haryana,Manesar,"Sector-2 IMT, Manesar - HSPCB",2018-12-21 03:00:00,26.0,123.0,13.0,CO
+India,Haryana,Manesar,"Sector-2 IMT, Manesar - HSPCB",2018-12-21 03:00:00,30.0,55.0,1.0,OZONE
+India,Haryana,Panchkula,"Sector-6, Panchkula - HSPCB",2018-12-21 03:00:00,149.0,306.0,30.0,PM2.5
+India,Haryana,Panchkula,"Sector-6, Panchkula - HSPCB",2018-12-21 03:00:00,28.0,36.0,22.0,NO2
+India,Haryana,Panchkula,"Sector-6, Panchkula - HSPCB",2018-12-21 03:00:00,7.0,16.0,2.0,SO2
+India,Haryana,Panchkula,"Sector-6, Panchkula - HSPCB",2018-12-21 03:00:00,34.0,62.0,16.0,CO
+India,Haryana,Panchkula,"Sector-6, Panchkula - HSPCB",2018-12-21 03:00:00,35.0,65.0,20.0,OZONE
+India,Haryana,Rohtak,"MD University, Rohtak, Haryana - HSPCB",2018-12-21 03:00:00,121.0,216.0,40.0,PM2.5
+India,Haryana,Rohtak,"MD University, Rohtak, Haryana - HSPCB",2018-12-21 03:00:00,11.0,13.0,8.0,SO2
+India,Haryana,Rohtak,"MD University, Rohtak, Haryana - HSPCB",2018-12-21 03:00:00,52.0,112.0,3.0,CO
+India,Haryana,Rohtak,"MD University, Rohtak, Haryana - HSPCB",2018-12-21 03:00:00,20.0,34.0,4.0,OZONE
+India,Jharkhand,Jorapokhar,"Tata Stadium, Jorapokhar - JSPCB",2018-12-21 03:00:00,321.0,500.0,193.0,PM10
+India,Jharkhand,Jorapokhar,"Tata Stadium, Jorapokhar - JSPCB",2018-12-21 03:00:00,10.0,11.0,8.0,NO2
+India,Jharkhand,Jorapokhar,"Tata Stadium, Jorapokhar - JSPCB",2018-12-21 03:00:00,2.0,2.0,2.0,NH3
+India,Jharkhand,Jorapokhar,"Tata Stadium, Jorapokhar - JSPCB",2018-12-21 03:00:00,61.0,125.0,5.0,SO2
+India,Jharkhand,Jorapokhar,"Tata Stadium, Jorapokhar - JSPCB",2018-12-21 03:00:00,26.0,43.0,3.0,OZONE
+India,Karnataka,Bengaluru,"BTM Layout, Bengaluru - CPCB",2018-12-21 03:00:00,130.0,260.0,6.0,PM2.5
+India,Karnataka,Bengaluru,"BTM Layout, Bengaluru - CPCB",2018-12-21 03:00:00,22.0,36.0,11.0,NO2
+India,Karnataka,Bengaluru,"BTM Layout, Bengaluru - CPCB",2018-12-21 03:00:00,17.0,20.0,14.0,SO2
+India,Karnataka,Bengaluru,"BTM Layout, Bengaluru - CPCB",2018-12-21 03:00:00,37.0,80.0,7.0,CO
+India,Karnataka,Bengaluru,"BTM Layout, Bengaluru - CPCB",2018-12-21 03:00:00,67.0,114.0,43.0,OZONE
+India,Karnataka,Bengaluru,"Bapuji Nagar, Bengaluru - KSPCB",2018-12-21 03:00:00,93.0,132.0,70.0,PM2.5
+India,Karnataka,Bengaluru,"Bapuji Nagar, Bengaluru - KSPCB",2018-12-21 03:00:00,98.0,131.0,65.0,PM10
+India,Karnataka,Bengaluru,"Bapuji Nagar, Bengaluru - KSPCB",2018-12-21 03:00:00,79.0,121.0,42.0,NO2
+India,Karnataka,Bengaluru,"Bapuji Nagar, Bengaluru - KSPCB",2018-12-21 03:00:00,4.0,4.0,3.0,NH3
+India,Karnataka,Bengaluru,"Bapuji Nagar, Bengaluru - KSPCB",2018-12-21 03:00:00,8.0,12.0,5.0,SO2
+India,Karnataka,Bengaluru,"Bapuji Nagar, Bengaluru - KSPCB",2018-12-21 03:00:00,266.0,266.0,13.0,OZONE
+India,Karnataka,Bengaluru,"City Railway Station, Bengaluru - KSPCB",2018-12-21 03:00:00,105.0,153.0,60.0,PM10
+India,Karnataka,Bengaluru,"City Railway Station, Bengaluru - KSPCB",2018-12-21 03:00:00,47.0,96.0,14.0,NO2
+India,Karnataka,Bengaluru,"City Railway Station, Bengaluru - KSPCB",2018-12-21 03:00:00,9.0,13.0,5.0,SO2
+India,Karnataka,Bengaluru,"City Railway Station, Bengaluru - KSPCB",2018-12-21 03:00:00,69.0,81.0,58.0,CO
+India,Karnataka,Bengaluru,"Hebbal, Bengaluru - KSPCB",2018-12-21 03:00:00,,,,PM2.5
+India,Karnataka,Bengaluru,"Hebbal, Bengaluru - KSPCB",2018-12-21 03:00:00,,,,PM10
+India,Karnataka,Bengaluru,"Hebbal, Bengaluru - KSPCB",2018-12-21 03:00:00,,,,NO2
+India,Karnataka,Bengaluru,"Hebbal, Bengaluru - KSPCB",2018-12-21 03:00:00,,,,NH3
+India,Karnataka,Bengaluru,"Hebbal, Bengaluru - KSPCB",2018-12-21 03:00:00,,,,SO2
+India,Karnataka,Bengaluru,"Hebbal, Bengaluru - KSPCB",2018-12-21 03:00:00,34.0,35.0,32.0,CO
+India,Karnataka,Bengaluru,"Hebbal, Bengaluru - KSPCB",2018-12-21 03:00:00,46.0,48.0,43.0,OZONE
+India,Karnataka,Bengaluru,"Hombegowda Nagar, Bengaluru - KSPCB",2018-12-21 03:00:00,67.0,92.0,54.0,PM2.5
+India,Karnataka,Bengaluru,"Hombegowda Nagar, Bengaluru - KSPCB",2018-12-21 03:00:00,82.0,123.0,54.0,PM10
+India,Karnataka,Bengaluru,"Hombegowda Nagar, Bengaluru - KSPCB",2018-12-21 03:00:00,30.0,83.0,10.0,NO2
+India,Karnataka,Bengaluru,"Hombegowda Nagar, Bengaluru - KSPCB",2018-12-21 03:00:00,2.0,3.0,2.0,NH3
+India,Karnataka,Bengaluru,"Hombegowda Nagar, Bengaluru - KSPCB",2018-12-21 03:00:00,4.0,5.0,2.0,SO2
+India,Karnataka,Bengaluru,"Hombegowda Nagar, Bengaluru - KSPCB",2018-12-21 03:00:00,31.0,63.0,17.0,CO
+India,Karnataka,Bengaluru,"Hombegowda Nagar, Bengaluru - KSPCB",2018-12-21 03:00:00,195.0,195.0,37.0,OZONE
+India,Karnataka,Bengaluru,"Jayanagar 5th Block, Bengaluru - KSPCB",2018-12-21 03:00:00,107.0,210.0,73.0,PM2.5
+India,Karnataka,Bengaluru,"Jayanagar 5th Block, Bengaluru - KSPCB",2018-12-21 03:00:00,185.0,332.0,72.0,PM10
+India,Karnataka,Bengaluru,"Jayanagar 5th Block, Bengaluru - KSPCB",2018-12-21 03:00:00,80.0,151.0,20.0,NO2
+India,Karnataka,Bengaluru,"Jayanagar 5th Block, Bengaluru - KSPCB",2018-12-21 03:00:00,3.0,4.0,2.0,NH3
+India,Karnataka,Bengaluru,"Jayanagar 5th Block, Bengaluru - KSPCB",2018-12-21 03:00:00,4.0,5.0,2.0,SO2
+India,Karnataka,Bengaluru,"Jayanagar 5th Block, Bengaluru - KSPCB",2018-12-21 03:00:00,72.0,122.0,14.0,CO
+India,Karnataka,Bengaluru,"Jayanagar 5th Block, Bengaluru - KSPCB",2018-12-21 03:00:00,85.0,114.0,7.0,OZONE
+India,Karnataka,Bengaluru,"Peenya, Bengaluru - CPCB",2018-12-21 03:00:00,66.0,139.0,35.0,PM2.5
+India,Karnataka,Bengaluru,"Peenya, Bengaluru - CPCB",2018-12-21 03:00:00,40.0,76.0,28.0,NO2
+India,Karnataka,Bengaluru,"Peenya, Bengaluru - CPCB",2018-12-21 03:00:00,10.0,17.0,7.0,NH3
+India,Karnataka,Bengaluru,"Peenya, Bengaluru - CPCB",2018-12-21 03:00:00,15.0,77.0,2.0,SO2
+India,Karnataka,Bengaluru,"Peenya, Bengaluru - CPCB",2018-12-21 03:00:00,41.0,74.0,25.0,CO
+India,Karnataka,Bengaluru,"Sanegurava Halli, Bengaluru - KSPCB",2018-12-21 03:00:00,46.0,57.0,37.0,PM10
+India,Karnataka,Bengaluru,"Sanegurava Halli, Bengaluru - KSPCB",2018-12-21 03:00:00,35.0,92.0,10.0,NO2
+India,Karnataka,Bengaluru,"Sanegurava Halli, Bengaluru - KSPCB",2018-12-21 03:00:00,1.0,2.0,1.0,SO2
+India,Karnataka,Bengaluru,"Sanegurava Halli, Bengaluru - KSPCB",2018-12-21 03:00:00,32.0,63.0,20.0,CO
+India,Karnataka,Bengaluru,"Silk Board, Bengaluru - KSPCB",2018-12-21 03:00:00,67.0,90.0,50.0,PM2.5
+India,Karnataka,Bengaluru,"Silk Board, Bengaluru - KSPCB",2018-12-21 03:00:00,82.0,118.0,55.0,PM10
+India,Karnataka,Bengaluru,"Silk Board, Bengaluru - KSPCB",2018-12-21 03:00:00,34.0,60.0,18.0,NO2
+India,Karnataka,Bengaluru,"Silk Board, Bengaluru - KSPCB",2018-12-21 03:00:00,6.0,7.0,5.0,NH3
+India,Karnataka,Bengaluru,"Silk Board, Bengaluru - KSPCB",2018-12-21 03:00:00,3.0,7.0,1.0,SO2
+India,Karnataka,Bengaluru,"Silk Board, Bengaluru - KSPCB",2018-12-21 03:00:00,16.0,57.0,6.0,CO
+India,Karnataka,Bengaluru,"Silk Board, Bengaluru - KSPCB",2018-12-21 03:00:00,78.0,167.0,27.0,OZONE
+India,Karnataka,Chikkaballapur,"Chikkaballapur Rural, Chikkaballapur - KSPCB",2018-12-21 03:00:00,59.0,119.0,36.0,PM2.5
+India,Karnataka,Chikkaballapur,"Chikkaballapur Rural, Chikkaballapur - KSPCB",2018-12-21 03:00:00,67.0,123.0,45.0,PM10
+India,Karnataka,Chikkaballapur,"Chikkaballapur Rural, Chikkaballapur - KSPCB",2018-12-21 03:00:00,47.0,56.0,44.0,NO2
+India,Karnataka,Chikkaballapur,"Chikkaballapur Rural, Chikkaballapur - KSPCB",2018-12-21 03:00:00,2.0,3.0,2.0,NH3
+India,Karnataka,Chikkaballapur,"Chikkaballapur Rural, Chikkaballapur - KSPCB",2018-12-21 03:00:00,9.0,15.0,4.0,SO2
+India,Karnataka,Chikkaballapur,"Chikkaballapur Rural, Chikkaballapur - KSPCB",2018-12-21 03:00:00,19.0,27.0,15.0,CO
+India,Karnataka,Chikkaballapur,"Chikkaballapur Rural, Chikkaballapur - KSPCB",2018-12-21 03:00:00,21.0,29.0,17.0,OZONE
+India,Karnataka,Hubballi,"Deshpande Nagar, Hubballi - KSPCB",2018-12-21 03:00:00,63.0,143.0,30.0,PM2.5
+India,Karnataka,Hubballi,"Deshpande Nagar, Hubballi - KSPCB",2018-12-21 03:00:00,82.0,183.0,39.0,PM10
+India,Karnataka,Hubballi,"Deshpande Nagar, Hubballi - KSPCB",2018-12-21 03:00:00,33.0,105.0,15.0,NO2
+India,Karnataka,Hubballi,"Deshpande Nagar, Hubballi - KSPCB",2018-12-21 03:00:00,1.0,2.0,1.0,NH3
+India,Karnataka,Hubballi,"Deshpande Nagar, Hubballi - KSPCB",2018-12-21 03:00:00,1.0,3.0,1.0,SO2
+India,Karnataka,Hubballi,"Deshpande Nagar, Hubballi - KSPCB",2018-12-21 03:00:00,26.0,80.0,16.0,CO
+India,Karnataka,Hubballi,"Deshpande Nagar, Hubballi - KSPCB",2018-12-21 03:00:00,49.0,66.0,3.0,OZONE
+India,Kerala,Thiruvananthapuram,"Plammoodu, Thiruvananthapuram - Kerala PCB",2018-12-21 03:00:00,139.0,227.0,92.0,PM2.5
+India,Kerala,Thiruvananthapuram,"Plammoodu, Thiruvananthapuram - Kerala PCB",2018-12-21 03:00:00,99.0,129.0,75.0,PM10
+India,Kerala,Thiruvananthapuram,"Plammoodu, Thiruvananthapuram - Kerala PCB",2018-12-21 03:00:00,12.0,35.0,1.0,NO2
+India,Kerala,Thiruvananthapuram,"Plammoodu, Thiruvananthapuram - Kerala PCB",2018-12-21 03:00:00,1.0,2.0,1.0,NH3
+India,Kerala,Thiruvananthapuram,"Plammoodu, Thiruvananthapuram - Kerala PCB",2018-12-21 03:00:00,32.0,61.0,6.0,SO2
+India,Kerala,Thiruvananthapuram,"Plammoodu, Thiruvananthapuram - Kerala PCB",2018-12-21 03:00:00,110.0,117.0,105.0,CO
+India,Kerala,Thiruvananthapuram,"Plammoodu, Thiruvananthapuram - Kerala PCB",2018-12-21 03:00:00,76.0,114.0,28.0,OZONE
+India,Madhya Pradesh,Dewas,"Bhopal Chauraha, Dewas - MPPCB",2018-12-21 03:00:00,85.0,159.0,38.0,PM2.5
+India,Madhya Pradesh,Dewas,"Bhopal Chauraha, Dewas - MPPCB",2018-12-21 03:00:00,98.0,164.0,54.0,PM10
+India,Madhya Pradesh,Dewas,"Bhopal Chauraha, Dewas - MPPCB",2018-12-21 03:00:00,38.0,73.0,14.0,NO2
+India,Madhya Pradesh,Dewas,"Bhopal Chauraha, Dewas - MPPCB",2018-12-21 03:00:00,4.0,4.0,3.0,NH3
+India,Madhya Pradesh,Dewas,"Bhopal Chauraha, Dewas - MPPCB",2018-12-21 03:00:00,7.0,11.0,4.0,SO2
+India,Madhya Pradesh,Dewas,"Bhopal Chauraha, Dewas - MPPCB",2018-12-21 03:00:00,29.0,56.0,1.0,CO
+India,Madhya Pradesh,Dewas,"Bhopal Chauraha, Dewas - MPPCB",2018-12-21 03:00:00,120.0,159.0,64.0,OZONE
+India,Madhya Pradesh,Mandideep,"Sector-D Industrial Area, Mandideep - MPPCB",2018-12-21 03:00:00,190.0,324.0,53.0,PM2.5
+India,Madhya Pradesh,Mandideep,"Sector-D Industrial Area, Mandideep - MPPCB",2018-12-21 03:00:00,165.0,272.0,90.0,PM10
+India,Madhya Pradesh,Mandideep,"Sector-D Industrial Area, Mandideep - MPPCB",2018-12-21 03:00:00,34.0,100.0,8.0,NO2
+India,Madhya Pradesh,Mandideep,"Sector-D Industrial Area, Mandideep - MPPCB",2018-12-21 03:00:00,3.0,9.0,1.0,NH3
+India,Madhya Pradesh,Mandideep,"Sector-D Industrial Area, Mandideep - MPPCB",2018-12-21 03:00:00,43.0,110.0,23.0,SO2
+India,Madhya Pradesh,Mandideep,"Sector-D Industrial Area, Mandideep - MPPCB",2018-12-21 03:00:00,40.0,77.0,18.0,CO
+India,Madhya Pradesh,Mandideep,"Sector-D Industrial Area, Mandideep - MPPCB",2018-12-21 03:00:00,75.0,111.0,29.0,OZONE
+India,Madhya Pradesh,Pithampur,"Sector-2 Industrial Area, Pithampur - MPPCB",2018-12-21 03:00:00,104.0,231.0,47.0,PM2.5
+India,Madhya Pradesh,Pithampur,"Sector-2 Industrial Area, Pithampur - MPPCB",2018-12-21 03:00:00,114.0,172.0,72.0,PM10
+India,Madhya Pradesh,Pithampur,"Sector-2 Industrial Area, Pithampur - MPPCB",2018-12-21 03:00:00,22.0,56.0,10.0,NO2
+India,Madhya Pradesh,Pithampur,"Sector-2 Industrial Area, Pithampur - MPPCB",2018-12-21 03:00:00,4.0,6.0,3.0,NH3
+India,Madhya Pradesh,Pithampur,"Sector-2 Industrial Area, Pithampur - MPPCB",2018-12-21 03:00:00,19.0,74.0,8.0,SO2
+India,Madhya Pradesh,Pithampur,"Sector-2 Industrial Area, Pithampur - MPPCB",2018-12-21 03:00:00,21.0,46.0,15.0,CO
+India,Madhya Pradesh,Pithampur,"Sector-2 Industrial Area, Pithampur - MPPCB",2018-12-21 03:00:00,92.0,118.0,39.0,OZONE
+India,Madhya Pradesh,Satna,"Bandhavgar Colony, Satna - MPPCB",2018-12-21 03:00:00,18.0,51.0,1.0,PM2.5
+India,Madhya Pradesh,Satna,"Bandhavgar Colony, Satna - MPPCB",2018-12-21 03:00:00,148.0,500.0,49.0,PM10
+India,Madhya Pradesh,Satna,"Bandhavgar Colony, Satna - MPPCB",2018-12-21 03:00:00,51.0,55.0,49.0,SO2
+India,Madhya Pradesh,Satna,"Bandhavgar Colony, Satna - MPPCB",2018-12-21 03:00:00,100.0,108.0,80.0,CO
+India,Madhya Pradesh,Singrauli,"Vindhyachal STPS, Singrauli - MPPCB",2018-12-21 03:00:00,337.0,448.0,122.0,PM2.5
+India,Madhya Pradesh,Singrauli,"Vindhyachal STPS, Singrauli - MPPCB",2018-12-21 03:00:00,318.0,500.0,126.0,PM10
+India,Madhya Pradesh,Singrauli,"Vindhyachal STPS, Singrauli - MPPCB",2018-12-21 03:00:00,36.0,76.0,17.0,NO2
+India,Madhya Pradesh,Singrauli,"Vindhyachal STPS, Singrauli - MPPCB",2018-12-21 03:00:00,4.0,6.0,2.0,NH3
+India,Madhya Pradesh,Singrauli,"Vindhyachal STPS, Singrauli - MPPCB",2018-12-21 03:00:00,40.0,68.0,18.0,SO2
+India,Madhya Pradesh,Singrauli,"Vindhyachal STPS, Singrauli - MPPCB",2018-12-21 03:00:00,53.0,114.0,14.0,CO
+India,Madhya Pradesh,Singrauli,"Vindhyachal STPS, Singrauli - MPPCB",2018-12-21 03:00:00,64.0,130.0,6.0,OZONE
+India,Madhya Pradesh,Ujjain,"Mahakaleshwar Temple, Ujjain - MPPCB",2018-12-21 03:00:00,214.0,410.0,47.0,PM2.5
+India,Madhya Pradesh,Ujjain,"Mahakaleshwar Temple, Ujjain - MPPCB",2018-12-21 03:00:00,161.0,357.0,70.0,PM10
+India,Madhya Pradesh,Ujjain,"Mahakaleshwar Temple, Ujjain - MPPCB",2018-12-21 03:00:00,53.0,120.0,18.0,NO2
+India,Madhya Pradesh,Ujjain,"Mahakaleshwar Temple, Ujjain - MPPCB",2018-12-21 03:00:00,8.0,13.0,4.0,NH3
+India,Madhya Pradesh,Ujjain,"Mahakaleshwar Temple, Ujjain - MPPCB",2018-12-21 03:00:00,12.0,26.0,5.0,SO2
+India,Madhya Pradesh,Ujjain,"Mahakaleshwar Temple, Ujjain - MPPCB",2018-12-21 03:00:00,53.0,108.0,19.0,CO
+India,Madhya Pradesh,Ujjain,"Mahakaleshwar Temple, Ujjain - MPPCB",2018-12-21 03:00:00,88.0,154.0,1.0,OZONE
+India,Maharashtra,Aurangabad,"More Chowk Waluj, Aurangabad - MPCB",2018-12-21 03:00:00,96.0,188.0,40.0,PM2.5
+India,Maharashtra,Aurangabad,"More Chowk Waluj, Aurangabad - MPCB",2018-12-21 03:00:00,102.0,200.0,40.0,PM10
+India,Maharashtra,Aurangabad,"More Chowk Waluj, Aurangabad - MPCB",2018-12-21 03:00:00,22.0,25.0,19.0,NO2
+India,Maharashtra,Aurangabad,"More Chowk Waluj, Aurangabad - MPCB",2018-12-21 03:00:00,5.0,5.0,5.0,NH3
+India,Maharashtra,Aurangabad,"More Chowk Waluj, Aurangabad - MPCB",2018-12-21 03:00:00,6.0,11.0,1.0,SO2
+India,Maharashtra,Aurangabad,"More Chowk Waluj, Aurangabad - MPCB",2018-12-21 03:00:00,35.0,106.0,8.0,CO
+India,Maharashtra,Aurangabad,"More Chowk Waluj, Aurangabad - MPCB",2018-12-21 03:00:00,64.0,102.0,3.0,OZONE
+India,Maharashtra,Chandrapur,"Chandrapur, Chandrapur - MPCB",2018-12-21 03:00:00,101.0,263.0,38.0,PM2.5
+India,Maharashtra,Chandrapur,"Chandrapur, Chandrapur - MPCB",2018-12-21 03:00:00,113.0,183.0,70.0,PM10
+India,Maharashtra,Chandrapur,"Chandrapur, Chandrapur - MPCB",2018-12-21 03:00:00,27.0,52.0,14.0,NO2
+India,Maharashtra,Chandrapur,"Chandrapur, Chandrapur - MPCB",2018-12-21 03:00:00,9.0,11.0,7.0,NH3
+India,Maharashtra,Chandrapur,"Chandrapur, Chandrapur - MPCB",2018-12-21 03:00:00,12.0,34.0,10.0,SO2
+India,Maharashtra,Chandrapur,"Chandrapur, Chandrapur - MPCB",2018-12-21 03:00:00,17.0,30.0,8.0,CO
+India,Maharashtra,Chandrapur,"Chandrapur, Chandrapur - MPCB",2018-12-21 03:00:00,10.0,11.0,10.0,OZONE
+India,Maharashtra,Chandrapur,"MIDC Khutala, Chandrapur - MPCB",2018-12-21 03:00:00,,,,PM2.5
+India,Maharashtra,Chandrapur,"MIDC Khutala, Chandrapur - MPCB",2018-12-21 03:00:00,,,,PM10
+India,Maharashtra,Chandrapur,"MIDC Khutala, Chandrapur - MPCB",2018-12-21 03:00:00,,,,NO2
+India,Maharashtra,Chandrapur,"MIDC Khutala, Chandrapur - MPCB",2018-12-21 03:00:00,,,,NH3
+India,Maharashtra,Chandrapur,"MIDC Khutala, Chandrapur - MPCB",2018-12-21 03:00:00,,,,SO2
+India,Maharashtra,Chandrapur,"MIDC Khutala, Chandrapur - MPCB",2018-12-21 03:00:00,,,,CO
+India,Maharashtra,Mumbai,"Bandra, Mumbai - MPCB",2018-12-21 03:00:00,89.0,255.0,33.0,PM2.5
+India,Maharashtra,Mumbai,"Bandra, Mumbai - MPCB",2018-12-21 03:00:00,113.0,171.0,51.0,PM10
+India,Maharashtra,Mumbai,"Bandra, Mumbai - MPCB",2018-12-21 03:00:00,83.0,147.0,42.0,NO2
+India,Maharashtra,Mumbai,"Bandra, Mumbai - MPCB",2018-12-21 03:00:00,22.0,44.0,11.0,SO2
+India,Maharashtra,Mumbai,"Bandra, Mumbai - MPCB",2018-12-21 03:00:00,98.0,103.0,59.0,CO
+India,Maharashtra,Mumbai,"Bandra, Mumbai - MPCB",2018-12-21 03:00:00,44.0,63.0,37.0,OZONE
+India,Maharashtra,Nagpur,"Opp GPO Civil Lines, Nagpur - MPCB",2018-12-21 03:00:00,141.0,315.0,47.0,PM2.5
+India,Maharashtra,Nagpur,"Opp GPO Civil Lines, Nagpur - MPCB",2018-12-21 03:00:00,108.0,180.0,57.0,PM10
+India,Maharashtra,Nagpur,"Opp GPO Civil Lines, Nagpur - MPCB",2018-12-21 03:00:00,72.0,150.0,17.0,NO2
+India,Maharashtra,Nagpur,"Opp GPO Civil Lines, Nagpur - MPCB",2018-12-21 03:00:00,28.0,76.0,7.0,NH3
+India,Maharashtra,Nagpur,"Opp GPO Civil Lines, Nagpur - MPCB",2018-12-21 03:00:00,21.0,66.0,1.0,SO2
+India,Maharashtra,Nagpur,"Opp GPO Civil Lines, Nagpur - MPCB",2018-12-21 03:00:00,27.0,150.0,14.0,CO
+India,Maharashtra,Nagpur,"Opp GPO Civil Lines, Nagpur - MPCB",2018-12-21 03:00:00,49.0,59.0,18.0,OZONE
+India,Maharashtra,Nashik,"Gangapur Road, Nashik - MPCB",2018-12-21 03:00:00,32.0,62.0,8.0,PM2.5
+India,Maharashtra,Nashik,"Gangapur Road, Nashik - MPCB",2018-12-21 03:00:00,76.0,120.0,34.0,PM10
+India,Maharashtra,Nashik,"Gangapur Road, Nashik - MPCB",2018-12-21 03:00:00,70.0,121.0,32.0,NO2
+India,Maharashtra,Nashik,"Gangapur Road, Nashik - MPCB",2018-12-21 03:00:00,4.0,5.0,4.0,NH3
+India,Maharashtra,Nashik,"Gangapur Road, Nashik - MPCB",2018-12-21 03:00:00,18.0,44.0,2.0,SO2
+India,Maharashtra,Nashik,"Gangapur Road, Nashik - MPCB",2018-12-21 03:00:00,25.0,116.0,20.0,CO
+India,Maharashtra,Nashik,"Gangapur Road, Nashik - MPCB",2018-12-21 03:00:00,180.0,180.0,7.0,OZONE
+India,Maharashtra,Pune,"Karve Road Pune, Pune - MPCB",2018-12-21 03:00:00,177.0,322.0,44.0,PM2.5
+India,Maharashtra,Pune,"Karve Road Pune, Pune - MPCB",2018-12-21 03:00:00,121.0,233.0,22.0,PM10
+India,Maharashtra,Pune,"Karve Road Pune, Pune - MPCB",2018-12-21 03:00:00,16.0,24.0,12.0,NO2
+India,Maharashtra,Pune,"Karve Road Pune, Pune - MPCB",2018-12-21 03:00:00,89.0,110.0,70.0,SO2
+India,Maharashtra,Pune,"Karve Road Pune, Pune - MPCB",2018-12-21 03:00:00,102.0,151.0,95.0,CO
+India,Maharashtra,Pune,"Karve Road Pune, Pune - MPCB",2018-12-21 03:00:00,11.0,12.0,11.0,OZONE
+India,Maharashtra,Solapur,"Solapur, Solapur - MPCB",2018-12-21 03:00:00,105.0,294.0,31.0,PM2.5
+India,Maharashtra,Solapur,"Solapur, Solapur - MPCB",2018-12-21 03:00:00,142.0,411.0,41.0,PM10
+India,Maharashtra,Solapur,"Solapur, Solapur - MPCB",2018-12-21 03:00:00,87.0,153.0,52.0,NO2
+India,Maharashtra,Solapur,"Solapur, Solapur - MPCB",2018-12-21 03:00:00,13.0,15.0,12.0,SO2
+India,Maharashtra,Solapur,"Solapur, Solapur - MPCB",2018-12-21 03:00:00,79.0,157.0,47.0,CO
+India,Maharashtra,Solapur,"Solapur, Solapur - MPCB",2018-12-21 03:00:00,44.0,76.0,12.0,OZONE
+India,Maharashtra,Thane,"Pimpleshwar Mandir, Thane - MPCB",2018-12-21 03:00:00,86.0,154.0,50.0,PM2.5
+India,Maharashtra,Thane,"Pimpleshwar Mandir, Thane - MPCB",2018-12-21 03:00:00,122.0,174.0,85.0,PM10
+India,Maharashtra,Thane,"Pimpleshwar Mandir, Thane - MPCB",2018-12-21 03:00:00,111.0,212.0,30.0,NO2
+India,Maharashtra,Thane,"Pimpleshwar Mandir, Thane - MPCB",2018-12-21 03:00:00,4.0,6.0,2.0,NH3
+India,Maharashtra,Thane,"Pimpleshwar Mandir, Thane - MPCB",2018-12-21 03:00:00,46.0,111.0,9.0,SO2
+India,Maharashtra,Thane,"Pimpleshwar Mandir, Thane - MPCB",2018-12-21 03:00:00,38.0,102.0,6.0,CO
+India,Maharashtra,Thane,"Pimpleshwar Mandir, Thane - MPCB",2018-12-21 03:00:00,26.0,87.0,1.0,OZONE
+India,Odisha,Brajrajnagar,"GM Office, Brajrajnagar - OSPCB",2018-12-21 03:00:00,203.0,441.0,58.0,PM2.5
+India,Odisha,Brajrajnagar,"GM Office, Brajrajnagar - OSPCB",2018-12-21 03:00:00,146.0,423.0,51.0,PM10
+India,Odisha,Brajrajnagar,"GM Office, Brajrajnagar - OSPCB",2018-12-21 03:00:00,20.0,62.0,10.0,NO2
+India,Odisha,Brajrajnagar,"GM Office, Brajrajnagar - OSPCB",2018-12-21 03:00:00,10.0,18.0,3.0,NH3
+India,Odisha,Brajrajnagar,"GM Office, Brajrajnagar - OSPCB",2018-12-21 03:00:00,17.0,19.0,16.0,SO2
+India,Odisha,Brajrajnagar,"GM Office, Brajrajnagar - OSPCB",2018-12-21 03:00:00,74.0,96.0,55.0,CO
+India,Odisha,Brajrajnagar,"GM Office, Brajrajnagar - OSPCB",2018-12-21 03:00:00,6.0,17.0,4.0,OZONE
+India,Odisha,Talcher,"Talcher Coalfields,Talcher - OSPCB",2018-12-21 03:00:00,,,,PM2.5
+India,Odisha,Talcher,"Talcher Coalfields,Talcher - OSPCB",2018-12-21 03:00:00,,,,NO2
+India,Odisha,Talcher,"Talcher Coalfields,Talcher - OSPCB",2018-12-21 03:00:00,2.0,2.0,2.0,NH3
+India,Odisha,Talcher,"Talcher Coalfields,Talcher - OSPCB",2018-12-21 03:00:00,15.0,29.0,8.0,SO2
+India,Odisha,Talcher,"Talcher Coalfields,Talcher - OSPCB",2018-12-21 03:00:00,101.0,121.0,80.0,CO
+India,Odisha,Talcher,"Talcher Coalfields,Talcher - OSPCB",2018-12-21 03:00:00,8.0,16.0,1.0,OZONE
+India,Punjab,Amritsar,"Golden Temple, Amritsar - PPCB",2018-12-21 03:00:00,90.0,172.0,54.0,PM2.5
+India,Punjab,Amritsar,"Golden Temple, Amritsar - PPCB",2018-12-21 03:00:00,108.0,154.0,72.0,PM10
+India,Punjab,Amritsar,"Golden Temple, Amritsar - PPCB",2018-12-21 03:00:00,44.0,53.0,28.0,NO2
+India,Punjab,Amritsar,"Golden Temple, Amritsar - PPCB",2018-12-21 03:00:00,2.0,3.0,1.0,NH3
+India,Punjab,Amritsar,"Golden Temple, Amritsar - PPCB",2018-12-21 03:00:00,14.0,30.0,11.0,OZONE
+India,Punjab,Bathinda,"Hardev Nagar, Bathinda - PPCB",2018-12-21 03:00:00,77.0,99.0,50.0,PM2.5
+India,Punjab,Bathinda,"Hardev Nagar, Bathinda - PPCB",2018-12-21 03:00:00,118.0,223.0,59.0,PM10
+India,Punjab,Bathinda,"Hardev Nagar, Bathinda - PPCB",2018-12-21 03:00:00,18.0,29.0,2.0,NO2
+India,Punjab,Bathinda,"Hardev Nagar, Bathinda - PPCB",2018-12-21 03:00:00,10.0,15.0,3.0,SO2
+India,Punjab,Bathinda,"Hardev Nagar, Bathinda - PPCB",2018-12-21 03:00:00,22.0,37.0,12.0,CO
+India,Punjab,Jalandhar,"Civil Line, Jalandhar - PPCB",2018-12-21 03:00:00,73.0,109.0,51.0,PM2.5
+India,Punjab,Jalandhar,"Civil Line, Jalandhar - PPCB",2018-12-21 03:00:00,72.0,102.0,50.0,PM10
+India,Punjab,Jalandhar,"Civil Line, Jalandhar - PPCB",2018-12-21 03:00:00,24.0,24.0,24.0,NO2
+India,Punjab,Jalandhar,"Civil Line, Jalandhar - PPCB",2018-12-21 03:00:00,7.0,7.0,7.0,NH3
+India,Punjab,Jalandhar,"Civil Line, Jalandhar - PPCB",2018-12-21 03:00:00,5.0,15.0,2.0,SO2
+India,Punjab,Jalandhar,"Civil Line, Jalandhar - PPCB",2018-12-21 03:00:00,16.0,23.0,14.0,CO
+India,Punjab,Jalandhar,"Civil Line, Jalandhar - PPCB",2018-12-21 03:00:00,12.0,31.0,1.0,OZONE
+India,Punjab,Khanna,"Kalal Majra, Khanna - PPCB",2018-12-21 03:00:00,96.0,148.0,62.0,PM2.5
+India,Punjab,Khanna,"Kalal Majra, Khanna - PPCB",2018-12-21 03:00:00,119.0,153.0,93.0,PM10
+India,Punjab,Khanna,"Kalal Majra, Khanna - PPCB",2018-12-21 03:00:00,43.0,71.0,28.0,NO2
+India,Punjab,Khanna,"Kalal Majra, Khanna - PPCB",2018-12-21 03:00:00,2.0,3.0,2.0,NH3
+India,Punjab,Khanna,"Kalal Majra, Khanna - PPCB",2018-12-21 03:00:00,39.0,85.0,18.0,SO2
+India,Punjab,Khanna,"Kalal Majra, Khanna - PPCB",2018-12-21 03:00:00,18.0,61.0,12.0,CO
+India,Punjab,Khanna,"Kalal Majra, Khanna - PPCB",2018-12-21 03:00:00,5.0,8.0,1.0,OZONE
+India,Punjab,Ludhiana,"Punjab Agricultural University, Ludhiana - PPCB",2018-12-21 03:00:00,110.0,260.0,30.0,PM2.5
+India,Punjab,Ludhiana,"Punjab Agricultural University, Ludhiana - PPCB",2018-12-21 03:00:00,124.0,155.0,90.0,PM10
+India,Punjab,Ludhiana,"Punjab Agricultural University, Ludhiana - PPCB",2018-12-21 03:00:00,16.0,47.0,14.0,NO2
+India,Punjab,Ludhiana,"Punjab Agricultural University, Ludhiana - PPCB",2018-12-21 03:00:00,11.0,12.0,10.0,NH3
+India,Punjab,Ludhiana,"Punjab Agricultural University, Ludhiana - PPCB",2018-12-21 03:00:00,21.0,21.0,21.0,CO
+India,Punjab,Ludhiana,"Punjab Agricultural University, Ludhiana - PPCB",2018-12-21 03:00:00,25.0,33.0,4.0,OZONE
+India,Punjab,Mandi Gobindgarh,"RIMT University, Mandi Gobindgarh - PPCB",2018-12-21 03:00:00,240.0,320.0,85.0,PM2.5
+India,Punjab,Mandi Gobindgarh,"RIMT University, Mandi Gobindgarh - PPCB",2018-12-21 03:00:00,232.0,336.0,120.0,PM10
+India,Punjab,Mandi Gobindgarh,"RIMT University, Mandi Gobindgarh - PPCB",2018-12-21 03:00:00,21.0,22.0,19.0,NO2
+India,Punjab,Mandi Gobindgarh,"RIMT University, Mandi Gobindgarh - PPCB",2018-12-21 03:00:00,3.0,3.0,3.0,NH3
+India,Punjab,Mandi Gobindgarh,"RIMT University, Mandi Gobindgarh - PPCB",2018-12-21 03:00:00,12.0,31.0,6.0,SO2
+India,Punjab,Mandi Gobindgarh,"RIMT University, Mandi Gobindgarh - PPCB",2018-12-21 03:00:00,114.0,121.0,106.0,CO
+India,Punjab,Mandi Gobindgarh,"RIMT University, Mandi Gobindgarh - PPCB",2018-12-21 03:00:00,18.0,41.0,6.0,OZONE
+India,Punjab,Patiala,"Model Town, Patiala - PPCB",2018-12-21 03:00:00,157.0,218.0,94.0,PM2.5
+India,Punjab,Patiala,"Model Town, Patiala - PPCB",2018-12-21 03:00:00,154.0,212.0,118.0,PM10
+India,Punjab,Patiala,"Model Town, Patiala - PPCB",2018-12-21 03:00:00,39.0,56.0,25.0,NO2
+India,Punjab,Patiala,"Model Town, Patiala - PPCB",2018-12-21 03:00:00,8.0,10.0,8.0,NH3
+India,Punjab,Patiala,"Model Town, Patiala - PPCB",2018-12-21 03:00:00,11.0,20.0,7.0,SO2
+India,Punjab,Patiala,"Model Town, Patiala - PPCB",2018-12-21 03:00:00,41.0,104.0,28.0,CO
+India,Punjab,Patiala,"Model Town, Patiala - PPCB",2018-12-21 03:00:00,18.0,29.0,2.0,OZONE
+India,Punjab,Rupnagar,"Ratanpura, Rupnagar - PPCB",2018-12-21 03:00:00,141.0,309.0,67.0,PM2.5
+India,Punjab,Rupnagar,"Ratanpura, Rupnagar - PPCB",2018-12-21 03:00:00,142.0,295.0,57.0,PM10
+India,Punjab,Rupnagar,"Ratanpura, Rupnagar - PPCB",2018-12-21 03:00:00,15.0,17.0,2.0,NO2
+India,Punjab,Rupnagar,"Ratanpura, Rupnagar - PPCB",2018-12-21 03:00:00,9.0,10.0,8.0,SO2
+India,Punjab,Rupnagar,"Ratanpura, Rupnagar - PPCB",2018-12-21 03:00:00,25.0,29.0,20.0,CO
+India,Rajasthan,Ajmer,"Civil Lines,  Ajmer - RSPCB",2018-12-21 03:00:00,160.0,331.0,63.0,PM2.5
+India,Rajasthan,Ajmer,"Civil Lines,  Ajmer - RSPCB",2018-12-21 03:00:00,112.0,217.0,60.0,PM10
+India,Rajasthan,Ajmer,"Civil Lines,  Ajmer - RSPCB",2018-12-21 03:00:00,76.0,147.0,26.0,NO2
+India,Rajasthan,Ajmer,"Civil Lines,  Ajmer - RSPCB",2018-12-21 03:00:00,12.0,16.0,8.0,NH3
+India,Rajasthan,Ajmer,"Civil Lines,  Ajmer - RSPCB",2018-12-21 03:00:00,14.0,27.0,5.0,SO2
+India,Rajasthan,Ajmer,"Civil Lines,  Ajmer - RSPCB",2018-12-21 03:00:00,40.0,134.0,9.0,CO
+India,Rajasthan,Ajmer,"Civil Lines,  Ajmer - RSPCB",2018-12-21 03:00:00,58.0,118.0,9.0,OZONE
+India,Rajasthan,Alwar,"Moti Doongri, Alwar, Rajasthan - RSPCB",2018-12-21 03:00:00,114.0,245.0,12.0,PM2.5
+India,Rajasthan,Alwar,"Moti Doongri, Alwar, Rajasthan - RSPCB",2018-12-21 03:00:00,100.0,150.0,33.0,PM10
+India,Rajasthan,Alwar,"Moti Doongri, Alwar, Rajasthan - RSPCB",2018-12-21 03:00:00,101.0,163.0,54.0,NO2
+India,Rajasthan,Alwar,"Moti Doongri, Alwar, Rajasthan - RSPCB",2018-12-21 03:00:00,8.0,9.0,6.0,NH3
+India,Rajasthan,Alwar,"Moti Doongri, Alwar, Rajasthan - RSPCB",2018-12-21 03:00:00,21.0,38.0,2.0,SO2
+India,Rajasthan,Alwar,"Moti Doongri, Alwar, Rajasthan - RSPCB",2018-12-21 03:00:00,46.0,110.0,1.0,CO
+India,Rajasthan,Alwar,"Moti Doongri, Alwar, Rajasthan - RSPCB",2018-12-21 03:00:00,48.0,89.0,9.0,OZONE
+India,Rajasthan,Bhiwadi,"RIICO Ind. Area III, Bhiwadi, Rajasthan - RSPCB",2018-12-21 03:00:00,336.0,456.0,130.0,PM2.5
+India,Rajasthan,Bhiwadi,"RIICO Ind. Area III, Bhiwadi, Rajasthan - RSPCB",2018-12-21 03:00:00,396.0,500.0,145.0,PM10
+India,Rajasthan,Bhiwadi,"RIICO Ind. Area III, Bhiwadi, Rajasthan - RSPCB",2018-12-21 03:00:00,68.0,122.0,39.0,NO2
+India,Rajasthan,Bhiwadi,"RIICO Ind. Area III, Bhiwadi, Rajasthan - RSPCB",2018-12-21 03:00:00,3.0,5.0,2.0,NH3
+India,Rajasthan,Bhiwadi,"RIICO Ind. Area III, Bhiwadi, Rajasthan - RSPCB",2018-12-21 03:00:00,36.0,80.0,8.0,SO2
+India,Rajasthan,Bhiwadi,"RIICO Ind. Area III, Bhiwadi, Rajasthan - RSPCB",2018-12-21 03:00:00,47.0,108.0,33.0,CO
+India,Rajasthan,Bhiwadi,"RIICO Ind. Area III, Bhiwadi, Rajasthan - RSPCB",2018-12-21 03:00:00,34.0,63.0,1.0,OZONE
+India,Rajasthan,Jaipur,"Adarsh Nagar, Jaipur - RSPCB",2018-12-21 03:00:00,108.0,335.0,1.0,PM2.5
+India,Rajasthan,Jaipur,"Adarsh Nagar, Jaipur - RSPCB",2018-12-21 03:00:00,74.0,123.0,6.0,PM10
+India,Rajasthan,Jaipur,"Adarsh Nagar, Jaipur - RSPCB",2018-12-21 03:00:00,66.0,102.0,24.0,NO2
+India,Rajasthan,Jaipur,"Adarsh Nagar, Jaipur - RSPCB",2018-12-21 03:00:00,5.0,9.0,2.0,NH3
+India,Rajasthan,Jaipur,"Adarsh Nagar, Jaipur - RSPCB",2018-12-21 03:00:00,12.0,34.0,3.0,SO2
+India,Rajasthan,Jaipur,"Adarsh Nagar, Jaipur - RSPCB",2018-12-21 03:00:00,78.0,133.0,29.0,CO
+India,Rajasthan,Jaipur,"Adarsh Nagar, Jaipur - RSPCB",2018-12-21 03:00:00,62.0,127.0,1.0,OZONE
+India,Rajasthan,Jaipur,"Police Commissionerate, Jaipur - RSPCB",2018-12-21 03:00:00,276.0,436.0,78.0,PM2.5
+India,Rajasthan,Jaipur,"Police Commissionerate, Jaipur - RSPCB",2018-12-21 03:00:00,214.0,405.0,71.0,PM10
+India,Rajasthan,Jaipur,"Police Commissionerate, Jaipur - RSPCB",2018-12-21 03:00:00,55.0,139.0,1.0,NO2
+India,Rajasthan,Jaipur,"Police Commissionerate, Jaipur - RSPCB",2018-12-21 03:00:00,,,,NH3
+India,Rajasthan,Jaipur,"Police Commissionerate, Jaipur - RSPCB",2018-12-21 03:00:00,13.0,16.0,9.0,SO2
+India,Rajasthan,Jaipur,"Police Commissionerate, Jaipur - RSPCB",2018-12-21 03:00:00,37.0,117.0,4.0,CO
+India,Rajasthan,Jaipur,"Police Commissionerate, Jaipur - RSPCB",2018-12-21 03:00:00,39.0,77.0,7.0,OZONE
+India,Rajasthan,Jaipur,"Shastri Nagar, Jaipur - RSPCB",2018-12-21 03:00:00,253.0,379.0,82.0,PM2.5
+India,Rajasthan,Jaipur,"Shastri Nagar, Jaipur - RSPCB",2018-12-21 03:00:00,176.0,391.0,105.0,PM10
+India,Rajasthan,Jaipur,"Shastri Nagar, Jaipur - RSPCB",2018-12-21 03:00:00,66.0,100.0,38.0,NO2
+India,Rajasthan,Jaipur,"Shastri Nagar, Jaipur - RSPCB",2018-12-21 03:00:00,7.0,9.0,5.0,NH3
+India,Rajasthan,Jaipur,"Shastri Nagar, Jaipur - RSPCB",2018-12-21 03:00:00,18.0,33.0,1.0,SO2
+India,Rajasthan,Jaipur,"Shastri Nagar, Jaipur - RSPCB",2018-12-21 03:00:00,77.0,150.0,28.0,CO
+India,Rajasthan,Jaipur,"Shastri Nagar, Jaipur - RSPCB",2018-12-21 03:00:00,45.0,96.0,2.0,OZONE
+India,Rajasthan,Jodhpur,"Collectorate, Jodhpur - RSPCB",2018-12-21 03:00:00,238.0,418.0,45.0,PM2.5
+India,Rajasthan,Jodhpur,"Collectorate, Jodhpur - RSPCB",2018-12-21 03:00:00,204.0,428.0,103.0,PM10
+India,Rajasthan,Jodhpur,"Collectorate, Jodhpur - RSPCB",2018-12-21 03:00:00,53.0,76.0,42.0,NO2
+India,Rajasthan,Jodhpur,"Collectorate, Jodhpur - RSPCB",2018-12-21 03:00:00,19.0,45.0,1.0,SO2
+India,Rajasthan,Jodhpur,"Collectorate, Jodhpur - RSPCB",2018-12-21 03:00:00,42.0,120.0,4.0,CO
+India,Rajasthan,Jodhpur,"Collectorate, Jodhpur - RSPCB",2018-12-21 03:00:00,67.0,109.0,60.0,OZONE
+India,Rajasthan,Kota,"Shrinath Puram, Kota - RSPCB",2018-12-21 03:00:00,187.0,352.0,53.0,PM2.5
+India,Rajasthan,Kota,"Shrinath Puram, Kota - RSPCB",2018-12-21 03:00:00,156.0,297.0,50.0,PM10
+India,Rajasthan,Kota,"Shrinath Puram, Kota - RSPCB",2018-12-21 03:00:00,48.0,68.0,32.0,NO2
+India,Rajasthan,Kota,"Shrinath Puram, Kota - RSPCB",2018-12-21 03:00:00,7.0,14.0,3.0,NH3
+India,Rajasthan,Kota,"Shrinath Puram, Kota - RSPCB",2018-12-21 03:00:00,14.0,32.0,8.0,SO2
+India,Rajasthan,Kota,"Shrinath Puram, Kota - RSPCB",2018-12-21 03:00:00,37.0,102.0,2.0,CO
+India,Rajasthan,Kota,"Shrinath Puram, Kota - RSPCB",2018-12-21 03:00:00,27.0,49.0,5.0,OZONE
+India,Rajasthan,Pali,"Indira Colony Vistar, Pali - RSPCB",2018-12-21 03:00:00,98.0,300.0,37.0,PM2.5
+India,Rajasthan,Pali,"Indira Colony Vistar, Pali - RSPCB",2018-12-21 03:00:00,111.0,194.0,68.0,PM10
+India,Rajasthan,Pali,"Indira Colony Vistar, Pali - RSPCB",2018-12-21 03:00:00,44.0,84.0,25.0,NO2
+India,Rajasthan,Pali,"Indira Colony Vistar, Pali - RSPCB",2018-12-21 03:00:00,8.0,9.0,5.0,NH3
+India,Rajasthan,Pali,"Indira Colony Vistar, Pali - RSPCB",2018-12-21 03:00:00,10.0,20.0,3.0,SO2
+India,Rajasthan,Pali,"Indira Colony Vistar, Pali - RSPCB",2018-12-21 03:00:00,52.0,130.0,27.0,CO
+India,Rajasthan,Pali,"Indira Colony Vistar, Pali - RSPCB",2018-12-21 03:00:00,45.0,90.0,4.0,OZONE
+India,Rajasthan,Udaipur,"Ashok Nagar, Udaipur - RSPCB",2018-12-21 03:00:00,161.0,349.0,58.0,PM2.5
+India,Rajasthan,Udaipur,"Ashok Nagar, Udaipur - RSPCB",2018-12-21 03:00:00,193.0,429.0,89.0,PM10
+India,Rajasthan,Udaipur,"Ashok Nagar, Udaipur - RSPCB",2018-12-21 03:00:00,25.0,37.0,15.0,NO2
+India,Rajasthan,Udaipur,"Ashok Nagar, Udaipur - RSPCB",2018-12-21 03:00:00,6.0,12.0,3.0,NH3
+India,Rajasthan,Udaipur,"Ashok Nagar, Udaipur - RSPCB",2018-12-21 03:00:00,16.0,28.0,7.0,SO2
+India,Rajasthan,Udaipur,"Ashok Nagar, Udaipur - RSPCB",2018-12-21 03:00:00,56.0,159.0,26.0,CO
+India,Rajasthan,Udaipur,"Ashok Nagar, Udaipur - RSPCB",2018-12-21 03:00:00,49.0,129.0,1.0,OZONE
+India,TamilNadu,Chennai,"Alandur Bus Depot, Chennai - CPCB",2018-12-21 03:00:00,77.0,202.0,3.0,PM2.5
+India,TamilNadu,Chennai,"Alandur Bus Depot, Chennai - CPCB",2018-12-21 03:00:00,31.0,56.0,23.0,NO2
+India,TamilNadu,Chennai,"Alandur Bus Depot, Chennai - CPCB",2018-12-21 03:00:00,13.0,26.0,7.0,SO2
+India,TamilNadu,Chennai,"Alandur Bus Depot, Chennai - CPCB",2018-12-21 03:00:00,59.0,92.0,14.0,CO
+India,TamilNadu,Chennai,"Alandur Bus Depot, Chennai - CPCB",2018-12-21 03:00:00,18.0,26.0,10.0,OZONE
+India,TamilNadu,Chennai,"Manali, Chennai - CPCB",2018-12-21 03:00:00,105.0,429.0,24.0,PM2.5
+India,TamilNadu,Chennai,"Manali, Chennai - CPCB",2018-12-21 03:00:00,15.0,22.0,9.0,NO2
+India,TamilNadu,Chennai,"Manali, Chennai - CPCB",2018-12-21 03:00:00,15.0,24.0,14.0,NH3
+India,TamilNadu,Chennai,"Manali, Chennai - CPCB",2018-12-21 03:00:00,17.0,32.0,8.0,SO2
+India,TamilNadu,Chennai,"Manali, Chennai - CPCB",2018-12-21 03:00:00,50.0,75.0,41.0,CO
+India,TamilNadu,Chennai,"Velachery Res. Area, Chennai - CPCB",2018-12-21 03:00:00,45.0,64.0,24.0,PM2.5
+India,TamilNadu,Chennai,"Velachery Res. Area, Chennai - CPCB",2018-12-21 03:00:00,13.0,16.0,11.0,NO2
+India,TamilNadu,Chennai,"Velachery Res. Area, Chennai - CPCB",2018-12-21 03:00:00,7.0,10.0,4.0,SO2
+India,TamilNadu,Chennai,"Velachery Res. Area, Chennai - CPCB",2018-12-21 03:00:00,36.0,55.0,18.0,CO
+India,TamilNadu,Chennai,"Velachery Res. Area, Chennai - CPCB",2018-12-21 03:00:00,44.0,66.0,18.0,OZONE
+India,Telangana,Hyderabad,"Bollaram Industrial Area, Hyderabad - TSPCB",2018-12-21 03:00:00,77.0,132.0,41.0,PM2.5
+India,Telangana,Hyderabad,"Bollaram Industrial Area, Hyderabad - TSPCB",2018-12-21 03:00:00,87.0,148.0,54.0,PM10
+India,Telangana,Hyderabad,"Bollaram Industrial Area, Hyderabad - TSPCB",2018-12-21 03:00:00,27.0,48.0,11.0,NO2
+India,Telangana,Hyderabad,"Bollaram Industrial Area, Hyderabad - TSPCB",2018-12-21 03:00:00,2.0,3.0,2.0,NH3
+India,Telangana,Hyderabad,"Bollaram Industrial Area, Hyderabad - TSPCB",2018-12-21 03:00:00,5.0,9.0,2.0,SO2
+India,Telangana,Hyderabad,"Bollaram Industrial Area, Hyderabad - TSPCB",2018-12-21 03:00:00,24.0,47.0,17.0,CO
+India,Telangana,Hyderabad,"Bollaram Industrial Area, Hyderabad - TSPCB",2018-12-21 03:00:00,16.0,23.0,6.0,OZONE
+India,Telangana,Hyderabad,"Central University, Hyderabad - TSPCB",2018-12-21 03:00:00,80.0,128.0,46.0,PM2.5
+India,Telangana,Hyderabad,"Central University, Hyderabad - TSPCB",2018-12-21 03:00:00,106.0,151.0,76.0,PM10
+India,Telangana,Hyderabad,"Central University, Hyderabad - TSPCB",2018-12-21 03:00:00,81.0,139.0,39.0,NO2
+India,Telangana,Hyderabad,"Central University, Hyderabad - TSPCB",2018-12-21 03:00:00,4.0,5.0,3.0,NH3
+India,Telangana,Hyderabad,"Central University, Hyderabad - TSPCB",2018-12-21 03:00:00,5.0,13.0,1.0,SO2
+India,Telangana,Hyderabad,"Central University, Hyderabad - TSPCB",2018-12-21 03:00:00,30.0,97.0,21.0,CO
+India,Telangana,Hyderabad,"Central University, Hyderabad - TSPCB",2018-12-21 03:00:00,60.0,104.0,2.0,OZONE
+India,Telangana,Hyderabad,"ICRISAT Patancheru, Hyderabad - TSPCB",2018-12-21 03:00:00,100.0,187.0,42.0,PM2.5
+India,Telangana,Hyderabad,"ICRISAT Patancheru, Hyderabad - TSPCB",2018-12-21 03:00:00,104.0,157.0,52.0,PM10
+India,Telangana,Hyderabad,"ICRISAT Patancheru, Hyderabad - TSPCB",2018-12-21 03:00:00,34.0,67.0,12.0,NO2
+India,Telangana,Hyderabad,"ICRISAT Patancheru, Hyderabad - TSPCB",2018-12-21 03:00:00,3.0,5.0,2.0,NH3
+India,Telangana,Hyderabad,"ICRISAT Patancheru, Hyderabad - TSPCB",2018-12-21 03:00:00,15.0,43.0,7.0,SO2
+India,Telangana,Hyderabad,"ICRISAT Patancheru, Hyderabad - TSPCB",2018-12-21 03:00:00,21.0,72.0,9.0,CO
+India,Telangana,Hyderabad,"ICRISAT Patancheru, Hyderabad - TSPCB",2018-12-21 03:00:00,29.0,50.0,2.0,OZONE
+India,Telangana,Hyderabad,"IDA Pashamylaram, Hyderabad - TSPCB",2018-12-21 03:00:00,114.0,182.0,43.0,PM2.5
+India,Telangana,Hyderabad,"IDA Pashamylaram, Hyderabad - TSPCB",2018-12-21 03:00:00,111.0,152.0,63.0,PM10
+India,Telangana,Hyderabad,"IDA Pashamylaram, Hyderabad - TSPCB",2018-12-21 03:00:00,91.0,111.0,61.0,NO2
+India,Telangana,Hyderabad,"IDA Pashamylaram, Hyderabad - TSPCB",2018-12-21 03:00:00,1.0,1.0,1.0,NH3
+India,Telangana,Hyderabad,"IDA Pashamylaram, Hyderabad - TSPCB",2018-12-21 03:00:00,42.0,94.0,19.0,SO2
+India,Telangana,Hyderabad,"IDA Pashamylaram, Hyderabad - TSPCB",2018-12-21 03:00:00,30.0,73.0,11.0,CO
+India,Telangana,Hyderabad,"IDA Pashamylaram, Hyderabad - TSPCB",2018-12-21 03:00:00,24.0,45.0,4.0,OZONE
+India,Telangana,Hyderabad,"Sanathnagar, Hyderabad - TSPCB",2018-12-21 03:00:00,125.0,181.0,75.0,PM2.5
+India,Telangana,Hyderabad,"Sanathnagar, Hyderabad - TSPCB",2018-12-21 03:00:00,59.0,117.0,24.0,NO2
+India,Telangana,Hyderabad,"Sanathnagar, Hyderabad - TSPCB",2018-12-21 03:00:00,12.0,21.0,6.0,SO2
+India,Telangana,Hyderabad,"Sanathnagar, Hyderabad - TSPCB",2018-12-21 03:00:00,31.0,97.0,10.0,CO
+India,Telangana,Hyderabad,"Sanathnagar, Hyderabad - TSPCB",2018-12-21 03:00:00,39.0,72.0,3.0,OZONE
+India,Telangana,Hyderabad,"Zoo Park, Hyderabad - TSPCB",2018-12-21 03:00:00,,,,PM2.5
+India,Telangana,Hyderabad,"Zoo Park, Hyderabad - TSPCB",2018-12-21 03:00:00,,,,PM10
+India,Telangana,Hyderabad,"Zoo Park, Hyderabad - TSPCB",2018-12-21 03:00:00,,,,NO2
+India,Telangana,Hyderabad,"Zoo Park, Hyderabad - TSPCB",2018-12-21 03:00:00,,,,NH3
+India,Telangana,Hyderabad,"Zoo Park, Hyderabad - TSPCB",2018-12-21 03:00:00,,,,SO2
+India,Telangana,Hyderabad,"Zoo Park, Hyderabad - TSPCB",2018-12-21 03:00:00,37.0,100.0,28.0,CO
+India,Telangana,Hyderabad,"Zoo Park, Hyderabad - TSPCB",2018-12-21 03:00:00,70.0,109.0,12.0,OZONE
+India,Uttar_Pradesh,Agra,"Sanjay Palace, Agra - UPPCB",2018-12-21 03:00:00,372.0,476.0,224.0,PM2.5
+India,Uttar_Pradesh,Agra,"Sanjay Palace, Agra - UPPCB",2018-12-21 03:00:00,90.0,149.0,34.0,NO2
+India,Uttar_Pradesh,Agra,"Sanjay Palace, Agra - UPPCB",2018-12-21 03:00:00,17.0,32.0,1.0,SO2
+India,Uttar_Pradesh,Agra,"Sanjay Palace, Agra - UPPCB",2018-12-21 03:00:00,47.0,128.0,34.0,CO
+India,Uttar_Pradesh,Agra,"Sanjay Palace, Agra - UPPCB",2018-12-21 03:00:00,1.0,2.0,1.0,OZONE
+India,Uttar_Pradesh,Baghpat,"New Collectorate, Baghpat - UPPCB",2018-12-21 03:00:00,360.0,463.0,313.0,PM2.5
+India,Uttar_Pradesh,Baghpat,"New Collectorate, Baghpat - UPPCB",2018-12-21 03:00:00,231.0,398.0,162.0,PM10
+India,Uttar_Pradesh,Baghpat,"New Collectorate, Baghpat - UPPCB",2018-12-21 03:00:00,63.0,84.0,31.0,NO2
+India,Uttar_Pradesh,Baghpat,"New Collectorate, Baghpat - UPPCB",2018-12-21 03:00:00,22.0,31.0,17.0,NH3
+India,Uttar_Pradesh,Baghpat,"New Collectorate, Baghpat - UPPCB",2018-12-21 03:00:00,31.0,58.0,14.0,SO2
+India,Uttar_Pradesh,Baghpat,"New Collectorate, Baghpat - UPPCB",2018-12-21 03:00:00,45.0,56.0,8.0,CO
+India,Uttar_Pradesh,Baghpat,"New Collectorate, Baghpat - UPPCB",2018-12-21 03:00:00,221.0,221.0,4.0,OZONE
+India,Uttar_Pradesh,Bulandshahr,"Yamunapuram, Bulandshahr - UPPCB",2018-12-21 03:00:00,420.0,500.0,278.0,PM2.5
+India,Uttar_Pradesh,Bulandshahr,"Yamunapuram, Bulandshahr - UPPCB",2018-12-21 03:00:00,371.0,469.0,166.0,PM10
+India,Uttar_Pradesh,Bulandshahr,"Yamunapuram, Bulandshahr - UPPCB",2018-12-21 03:00:00,129.0,163.0,66.0,NO2
+India,Uttar_Pradesh,Bulandshahr,"Yamunapuram, Bulandshahr - UPPCB",2018-12-21 03:00:00,18.0,28.0,11.0,NH3
+India,Uttar_Pradesh,Bulandshahr,"Yamunapuram, Bulandshahr - UPPCB",2018-12-21 03:00:00,33.0,59.0,16.0,SO2
+India,Uttar_Pradesh,Bulandshahr,"Yamunapuram, Bulandshahr - UPPCB",2018-12-21 03:00:00,83.0,114.0,39.0,CO
+India,Uttar_Pradesh,Bulandshahr,"Yamunapuram, Bulandshahr - UPPCB",2018-12-21 03:00:00,190.0,192.0,5.0,OZONE
+India,Uttar_Pradesh,Ghaziabad,"Vasundhara, Ghaziabad, UP - UPPCB",2018-12-21 03:00:00,406.0,472.0,321.0,PM2.5
+India,Uttar_Pradesh,Ghaziabad,"Vasundhara, Ghaziabad, UP - UPPCB",2018-12-21 03:00:00,325.0,456.0,195.0,PM10
+India,Uttar_Pradesh,Ghaziabad,"Vasundhara, Ghaziabad, UP - UPPCB",2018-12-21 03:00:00,144.0,175.0,108.0,NO2
+India,Uttar_Pradesh,Ghaziabad,"Vasundhara, Ghaziabad, UP - UPPCB",2018-12-21 03:00:00,18.0,20.0,14.0,NH3
+India,Uttar_Pradesh,Ghaziabad,"Vasundhara, Ghaziabad, UP - UPPCB",2018-12-21 03:00:00,40.0,84.0,13.0,SO2
+India,Uttar_Pradesh,Ghaziabad,"Vasundhara, Ghaziabad, UP - UPPCB",2018-12-21 03:00:00,97.0,136.0,47.0,CO
+India,Uttar_Pradesh,Ghaziabad,"Vasundhara, Ghaziabad, UP - UPPCB",2018-12-21 03:00:00,41.0,100.0,6.0,OZONE
+India,Uttar_Pradesh,Greater_Noida,"Knowledge Park - III, Greater Noida - UPPCB",2018-12-21 03:00:00,411.0,471.0,230.0,PM2.5
+India,Uttar_Pradesh,Greater_Noida,"Knowledge Park - III, Greater Noida - UPPCB",2018-12-21 03:00:00,373.0,469.0,186.0,PM10
+India,Uttar_Pradesh,Greater_Noida,"Knowledge Park - III, Greater Noida - UPPCB",2018-12-21 03:00:00,160.0,255.0,75.0,NO2
+India,Uttar_Pradesh,Greater_Noida,"Knowledge Park - III, Greater Noida - UPPCB",2018-12-21 03:00:00,16.0,23.0,9.0,NH3
+India,Uttar_Pradesh,Greater_Noida,"Knowledge Park - III, Greater Noida - UPPCB",2018-12-21 03:00:00,13.0,37.0,1.0,SO2
+India,Uttar_Pradesh,Greater_Noida,"Knowledge Park - III, Greater Noida - UPPCB",2018-12-21 03:00:00,65.0,131.0,22.0,CO
+India,Uttar_Pradesh,Greater_Noida,"Knowledge Park - III, Greater Noida - UPPCB",2018-12-21 03:00:00,47.0,119.0,2.0,OZONE
+India,Uttar_Pradesh,Kanpur,"Nehru Nagar, Kanpur - UPPCB",2018-12-21 03:00:00,370.0,500.0,277.0,PM2.5
+India,Uttar_Pradesh,Kanpur,"Nehru Nagar, Kanpur - UPPCB",2018-12-21 03:00:00,127.0,205.0,62.0,NO2
+India,Uttar_Pradesh,Kanpur,"Nehru Nagar, Kanpur - UPPCB",2018-12-21 03:00:00,35.0,112.0,10.0,SO2
+India,Uttar_Pradesh,Kanpur,"Nehru Nagar, Kanpur - UPPCB",2018-12-21 03:00:00,79.0,155.0,10.0,CO
+India,Uttar_Pradesh,Kanpur,"Nehru Nagar, Kanpur - UPPCB",2018-12-21 03:00:00,76.0,121.0,3.0,OZONE
+India,Uttar_Pradesh,Lucknow,"Central School, Lucknow - CPCB",2018-12-21 03:00:00,307.0,363.0,230.0,PM2.5
+India,Uttar_Pradesh,Lucknow,"Central School, Lucknow - CPCB",2018-12-21 03:00:00,45.0,80.0,32.0,NO2
+India,Uttar_Pradesh,Lucknow,"Central School, Lucknow - CPCB",2018-12-21 03:00:00,6.0,7.0,5.0,SO2
+India,Uttar_Pradesh,Lucknow,"Central School, Lucknow - CPCB",2018-12-21 03:00:00,25.0,100.0,4.0,CO
+India,Uttar_Pradesh,Lucknow,"Central School, Lucknow - CPCB",2018-12-21 03:00:00,18.0,26.0,5.0,OZONE
+India,Uttar_Pradesh,Lucknow,"Lalbagh, Lucknow - CPCB",2018-12-21 03:00:00,377.0,471.0,335.0,PM2.5
+India,Uttar_Pradesh,Lucknow,"Lalbagh, Lucknow - CPCB",2018-12-21 03:00:00,86.0,157.0,41.0,NO2
+India,Uttar_Pradesh,Lucknow,"Lalbagh, Lucknow - CPCB",2018-12-21 03:00:00,15.0,25.0,7.0,SO2
+India,Uttar_Pradesh,Lucknow,"Lalbagh, Lucknow - CPCB",2018-12-21 03:00:00,62.0,113.0,32.0,CO
+India,Uttar_Pradesh,Lucknow,"Lalbagh, Lucknow - CPCB",2018-12-21 03:00:00,89.0,132.0,23.0,OZONE
+India,Uttar_Pradesh,Lucknow,"Nishant Ganj, Lucknow - UPPCB",2018-12-21 03:00:00,329.0,479.0,195.0,PM2.5
+India,Uttar_Pradesh,Lucknow,"Nishant Ganj, Lucknow - UPPCB",2018-12-21 03:00:00,47.0,86.0,24.0,NO2
+India,Uttar_Pradesh,Lucknow,"Nishant Ganj, Lucknow - UPPCB",2018-12-21 03:00:00,11.0,16.0,8.0,SO2
+India,Uttar_Pradesh,Lucknow,"Nishant Ganj, Lucknow - UPPCB",2018-12-21 03:00:00,17.0,127.0,8.0,CO
+India,Uttar_Pradesh,Lucknow,"Nishant Ganj, Lucknow - UPPCB",2018-12-21 03:00:00,37.0,59.0,10.0,OZONE
+India,Uttar_Pradesh,Lucknow,"Talkatora District Industries Center, Lucknow - CPCB",2018-12-21 03:00:00,323.0,391.0,250.0,PM2.5
+India,Uttar_Pradesh,Lucknow,"Talkatora District Industries Center, Lucknow - CPCB",2018-12-21 03:00:00,65.0,126.0,25.0,NO2
+India,Uttar_Pradesh,Lucknow,"Talkatora District Industries Center, Lucknow - CPCB",2018-12-21 03:00:00,11.0,18.0,8.0,NH3
+India,Uttar_Pradesh,Lucknow,"Talkatora District Industries Center, Lucknow - CPCB",2018-12-21 03:00:00,10.0,14.0,5.0,SO2
+India,Uttar_Pradesh,Lucknow,"Talkatora District Industries Center, Lucknow - CPCB",2018-12-21 03:00:00,50.0,85.0,10.0,CO
+India,Uttar_Pradesh,Moradabad,"Lajpat Nagar, Moradabad - UPPCB",2018-12-21 03:00:00,374.0,500.0,55.0,PM2.5
+India,Uttar_Pradesh,Moradabad,"Lajpat Nagar, Moradabad - UPPCB",2018-12-21 03:00:00,314.0,497.0,114.0,PM10
+India,Uttar_Pradesh,Moradabad,"Lajpat Nagar, Moradabad - UPPCB",2018-12-21 03:00:00,115.0,211.0,45.0,NO2
+India,Uttar_Pradesh,Moradabad,"Lajpat Nagar, Moradabad - UPPCB",2018-12-21 03:00:00,12.0,17.0,7.0,NH3
+India,Uttar_Pradesh,Moradabad,"Lajpat Nagar, Moradabad - UPPCB",2018-12-21 03:00:00,22.0,36.0,7.0,SO2
+India,Uttar_Pradesh,Moradabad,"Lajpat Nagar, Moradabad - UPPCB",2018-12-21 03:00:00,70.0,125.0,19.0,CO
+India,Uttar_Pradesh,Moradabad,"Lajpat Nagar, Moradabad - UPPCB",2018-12-21 03:00:00,65.0,151.0,3.0,OZONE
+India,Uttar_Pradesh,Muzaffarnagar,"New Mandi, Muzaffarnagar - UPPCB",2018-12-21 03:00:00,360.0,430.0,282.0,PM2.5
+India,Uttar_Pradesh,Muzaffarnagar,"New Mandi, Muzaffarnagar - UPPCB",2018-12-21 03:00:00,241.0,388.0,160.0,PM10
+India,Uttar_Pradesh,Muzaffarnagar,"New Mandi, Muzaffarnagar - UPPCB",2018-12-21 03:00:00,64.0,112.0,40.0,NO2
+India,Uttar_Pradesh,Muzaffarnagar,"New Mandi, Muzaffarnagar - UPPCB",2018-12-21 03:00:00,18.0,28.0,12.0,NH3
+India,Uttar_Pradesh,Muzaffarnagar,"New Mandi, Muzaffarnagar - UPPCB",2018-12-21 03:00:00,14.0,42.0,1.0,SO2
+India,Uttar_Pradesh,Muzaffarnagar,"New Mandi, Muzaffarnagar - UPPCB",2018-12-21 03:00:00,61.0,96.0,29.0,CO
+India,Uttar_Pradesh,Muzaffarnagar,"New Mandi, Muzaffarnagar - UPPCB",2018-12-21 03:00:00,77.0,116.0,32.0,OZONE
+India,Uttar_Pradesh,Noida,"Sector - 125, Noida, UP - UPPCB",2018-12-21 03:00:00,433.0,500.0,329.0,PM2.5
+India,Uttar_Pradesh,Noida,"Sector - 125, Noida, UP - UPPCB",2018-12-21 03:00:00,401.0,500.0,237.0,PM10
+India,Uttar_Pradesh,Noida,"Sector - 125, Noida, UP - UPPCB",2018-12-21 03:00:00,146.0,228.0,34.0,NO2
+India,Uttar_Pradesh,Noida,"Sector - 125, Noida, UP - UPPCB",2018-12-21 03:00:00,15.0,19.0,9.0,NH3
+India,Uttar_Pradesh,Noida,"Sector - 125, Noida, UP - UPPCB",2018-12-21 03:00:00,19.0,48.0,3.0,SO2
+India,Uttar_Pradesh,Noida,"Sector - 125, Noida, UP - UPPCB",2018-12-21 03:00:00,99.0,171.0,43.0,CO
+India,Uttar_Pradesh,Noida,"Sector - 125, Noida, UP - UPPCB",2018-12-21 03:00:00,19.0,64.0,3.0,OZONE
+India,Uttar_Pradesh,Noida,"Sector - 62, Noida, UP - IMD",2018-12-21 03:00:00,354.0,443.0,239.0,PM2.5
+India,Uttar_Pradesh,Noida,"Sector - 62, Noida, UP - IMD",2018-12-21 03:00:00,341.0,485.0,178.0,PM10
+India,Uttar_Pradesh,Noida,"Sector - 62, Noida, UP - IMD",2018-12-21 03:00:00,17.0,19.0,15.0,NO2
+India,Uttar_Pradesh,Noida,"Sector - 62, Noida, UP - IMD",2018-12-21 03:00:00,59.0,108.0,41.0,CO
+India,Uttar_Pradesh,Noida,"Sector - 62, Noida, UP - IMD",2018-12-21 03:00:00,36.0,58.0,23.0,OZONE
+India,Uttar_Pradesh,Varanasi,"Ardhali Bazar, Varanasi - UPPCB",2018-12-21 03:00:00,379.0,474.0,282.0,PM2.5
+India,Uttar_Pradesh,Varanasi,"Ardhali Bazar, Varanasi - UPPCB",2018-12-21 03:00:00,305.0,434.0,179.0,PM10
+India,Uttar_Pradesh,Varanasi,"Ardhali Bazar, Varanasi - UPPCB",2018-12-21 03:00:00,164.0,270.0,98.0,NO2
+India,Uttar_Pradesh,Varanasi,"Ardhali Bazar, Varanasi - UPPCB",2018-12-21 03:00:00,34.0,57.0,7.0,SO2
+India,Uttar_Pradesh,Varanasi,"Ardhali Bazar, Varanasi - UPPCB",2018-12-21 03:00:00,34.0,112.0,14.0,CO
+India,Uttar_Pradesh,Varanasi,"Ardhali Bazar, Varanasi - UPPCB",2018-12-21 03:00:00,28.0,197.0,4.0,OZONE
+India,West_Bengal,Asanol,"Asansol Court Area, Asansol - WBPCB",2018-12-21 03:00:00,287.0,350.0,140.0,PM2.5
+India,West_Bengal,Asanol,"Asansol Court Area, Asansol - WBPCB",2018-12-21 03:00:00,180.0,364.0,131.0,PM10
+India,West_Bengal,Asanol,"Asansol Court Area, Asansol - WBPCB",2018-12-21 03:00:00,69.0,107.0,38.0,NO2
+India,West_Bengal,Asanol,"Asansol Court Area, Asansol - WBPCB",2018-12-21 03:00:00,4.0,7.0,1.0,NH3
+India,West_Bengal,Asanol,"Asansol Court Area, Asansol - WBPCB",2018-12-21 03:00:00,9.0,51.0,1.0,SO2
+India,West_Bengal,Asanol,"Asansol Court Area, Asansol - WBPCB",2018-12-21 03:00:00,55.0,107.0,11.0,CO
+India,West_Bengal,Asanol,"Asansol Court Area, Asansol - WBPCB",2018-12-21 03:00:00,34.0,66.0,1.0,OZONE
+India,West_Bengal,Durgapur,"Sidhu Kanhu Indoor Stadium, Durgapur - WBPCB",2018-12-21 03:00:00,167.0,249.0,92.0,PM10
+India,West_Bengal,Durgapur,"Sidhu Kanhu Indoor Stadium, Durgapur - WBPCB",2018-12-21 03:00:00,12.0,20.0,8.0,SO2
+India,West_Bengal,Durgapur,"Sidhu Kanhu Indoor Stadium, Durgapur - WBPCB",2018-12-21 03:00:00,79.0,105.0,33.0,CO
+India,West_Bengal,Haldia,"Haldia, Haldia - WBPCB",2018-12-21 03:00:00,138.0,190.0,93.0,PM10
+India,West_Bengal,Haldia,"Haldia, Haldia - WBPCB",2018-12-21 03:00:00,42.0,81.0,26.0,NO2
+India,West_Bengal,Haldia,"Haldia, Haldia - WBPCB",2018-12-21 03:00:00,15.0,20.0,9.0,SO2
+India,West_Bengal,Haldia,"Haldia, Haldia - WBPCB",2018-12-21 03:00:00,27.0,34.0,14.0,CO
+India,West_Bengal,Haldia,"Haldia, Haldia - WBPCB",2018-12-21 03:00:00,20.0,33.0,4.0,OZONE
+India,West_Bengal,Howrah,"Ghusuri, Howrah - WBPCB",2018-12-21 03:00:00,297.0,411.0,119.0,PM2.5
+India,West_Bengal,Howrah,"Ghusuri, Howrah - WBPCB",2018-12-21 03:00:00,277.0,465.0,137.0,PM10
+India,West_Bengal,Howrah,"Ghusuri, Howrah - WBPCB",2018-12-21 03:00:00,104.0,180.0,63.0,NO2
+India,West_Bengal,Howrah,"Ghusuri, Howrah - WBPCB",2018-12-21 03:00:00,7.0,12.0,5.0,NH3
+India,West_Bengal,Howrah,"Ghusuri, Howrah - WBPCB",2018-12-21 03:00:00,60.0,132.0,16.0,SO2
+India,West_Bengal,Howrah,"Ghusuri, Howrah - WBPCB",2018-12-21 03:00:00,53.0,148.0,18.0,CO
+India,West_Bengal,Howrah,"Ghusuri, Howrah - WBPCB",2018-12-21 03:00:00,29.0,58.0,2.0,OZONE
+India,West_Bengal,Howrah,"Padmapukur, Howrah - WBPCB",2018-12-21 03:00:00,329.0,420.0,217.0,PM2.5
+India,West_Bengal,Howrah,"Padmapukur, Howrah - WBPCB",2018-12-21 03:00:00,217.0,377.0,129.0,PM10
+India,West_Bengal,Howrah,"Padmapukur, Howrah - WBPCB",2018-12-21 03:00:00,1.0,5.0,1.0,NO2
+India,West_Bengal,Howrah,"Padmapukur, Howrah - WBPCB",2018-12-21 03:00:00,6.0,6.0,5.0,NH3
+India,West_Bengal,Howrah,"Padmapukur, Howrah - WBPCB",2018-12-21 03:00:00,9.0,22.0,2.0,SO2
+India,West_Bengal,Howrah,"Padmapukur, Howrah - WBPCB",2018-12-21 03:00:00,34.0,121.0,21.0,CO
+India,West_Bengal,Howrah,"Padmapukur, Howrah - WBPCB",2018-12-21 03:00:00,163.0,163.0,1.0,OZONE
+India,West_Bengal,Kolkata,"Rabindra Bharati University, Kolkata - WBPCB",2018-12-21 03:00:00,383.0,500.0,301.0,PM2.5
+India,West_Bengal,Kolkata,"Rabindra Bharati University, Kolkata - WBPCB",2018-12-21 03:00:00,302.0,500.0,176.0,PM10
+India,West_Bengal,Kolkata,"Rabindra Bharati University, Kolkata - WBPCB",2018-12-21 03:00:00,94.0,158.0,47.0,NO2
+India,West_Bengal,Kolkata,"Rabindra Bharati University, Kolkata - WBPCB",2018-12-21 03:00:00,3.0,5.0,1.0,NH3
+India,West_Bengal,Kolkata,"Rabindra Bharati University, Kolkata - WBPCB",2018-12-21 03:00:00,16.0,34.0,6.0,SO2
+India,West_Bengal,Kolkata,"Rabindra Bharati University, Kolkata - WBPCB",2018-12-21 03:00:00,12.0,28.0,12.0,CO
+India,West_Bengal,Kolkata,"Rabindra Bharati University, Kolkata - WBPCB",2018-12-21 03:00:00,154.0,154.0,1.0,OZONE
+India,West_Bengal,Kolkata,"Victoria, Kolkata - WBPCB",2018-12-21 03:00:00,280.0,377.0,165.0,PM2.5
+India,West_Bengal,Kolkata,"Victoria, Kolkata - WBPCB",2018-12-21 03:00:00,183.0,313.0,125.0,PM10
+India,West_Bengal,Kolkata,"Victoria, Kolkata - WBPCB",2018-12-21 03:00:00,57.0,121.0,4.0,NO2
+India,West_Bengal,Kolkata,"Victoria, Kolkata - WBPCB",2018-12-21 03:00:00,26.0,56.0,6.0,NH3
+India,West_Bengal,Kolkata,"Victoria, Kolkata - WBPCB",2018-12-21 03:00:00,13.0,30.0,3.0,SO2
+India,West_Bengal,Kolkata,"Victoria, Kolkata - WBPCB",2018-12-21 03:00:00,48.0,134.0,27.0,CO
+India,West_Bengal,Kolkata,"Victoria, Kolkata - WBPCB",2018-12-21 03:00:00,61.0,114.0,4.0,OZONE
+India,West_Bengal,Siliguri,"Ward-32 Bapupara, Siliguri - WBPCB",2018-12-21 03:00:00,136.0,297.0,44.0,PM2.5
+India,West_Bengal,Siliguri,"Ward-32 Bapupara, Siliguri - WBPCB",2018-12-21 03:00:00,129.0,178.0,45.0,PM10
+India,West_Bengal,Siliguri,"Ward-32 Bapupara, Siliguri - WBPCB",2018-12-21 03:00:00,49.0,83.0,14.0,NO2
+India,West_Bengal,Siliguri,"Ward-32 Bapupara, Siliguri - WBPCB",2018-12-21 03:00:00,8.0,13.0,2.0,NH3
+India,West_Bengal,Siliguri,"Ward-32 Bapupara, Siliguri - WBPCB",2018-12-21 03:00:00,5.0,8.0,2.0,SO2
+India,West_Bengal,Siliguri,"Ward-32 Bapupara, Siliguri - WBPCB",2018-12-21 03:00:00,33.0,67.0,14.0,CO
+India,West_Bengal,Siliguri,"Ward-32 Bapupara, Siliguri - WBPCB",2018-12-21 03:00:00,33.0,65.0,7.0,OZONE
